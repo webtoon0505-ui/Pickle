@@ -1,12 +1,12 @@
 # 아쿠아 비서실 · 피클 통합 HQ
 
-6개 폰 피클 팀 통합 워크룸 대시보드. **단일 HTML 파일**이라 어디서든 바로 열립니다.
+**12-Phone HQ (총괄 2 + 직원 최대 10)** 확장형 워크룸 대시보드. **단일 HTML 파일**이라 어디서든 바로 열립니다.
 이 폰(@choihyeogjae5) 4개 채널 · 2작품 + 메인폰(@choihyeogjae6) 8개 채널 · 3작품 · 백오피스 4종 + 신영 폰(@sinyeong4) 5개 채널 · 1작품 = **채널 17개 · 작품 6편**.
 (이미지·아이콘 모두 base64로 파일 안에 박혀 있어 같이 올릴 파일이 없습니다.)
 
 | 파일 | 설명 |
 |---|---|
-| `index.html` (로컬 원본: `aqua-office.html`) | 대시보드 본체 (약 236KB, 이미지·아이콘 임베드 완료) |
+| `aqua-office.html` | 대시보드 본체 (이미지·아이콘 임베드 완료) |
 | `aqua-office-room.png` | 아이소메트릭 비서실 원본 (1329×1183, 투명 배경) |
 | `aqua-office-room-original.png` | 생성 원본 (검은 배경 버전 백업) |
 | `room_880.webp` | HTML에 심은 리사이즈본 (880×783, 102KB) |
@@ -17,6 +17,17 @@
 - **iPhone**: 파일 앱에서 `aqua-office.html` → 공유 → Safari로 열기 → 공유 → "홈 화면에 추가"
   (PWA 메타태그가 들어 있어 앱처럼 전체화면으로 뜨고, 아이콘 이름은 `피클 HQ`)
 - **Netlify Drop / GitHub Pages**: `aqua-office.html` 한 개만 업로드하면 됩니다. `index.html`로 이름을 바꾸면 루트에서 바로 열립니다.
+
+## 조직 체계 (12-Phone HQ)
+
+| 구분 | 슬롯 | 연결 폰 | 역할 |
+|---|---|---|---|
+| 총괄 | 2 | `@choihyeogjae5` · `@choihyeogjae6` | 비서총괄(Chief of Staff) · 기획총괄(Chief Planning Lead) |
+| 직원 | #01 | `@sinyeong4` | 집필 — 샤오홍슈·X맛집·몽골페북·문명전쟁·글로벌 |
+| 직원 | #02 | `@laikis5` | 해외 번역 — 영문 60편 |
+| 직원 | #03 | `@ledis7` | 집필 — 겜판 배정 (대기) |
+| 직원 | #04 | `@lailla5` | 집필 — 로판 배정 (대기) |
+| 직원 | #05~#10 | 미배정 | 슬롯 대기 — SNS·숏폼 / 해외번역 / 웹소설 윤문 / 리서치·모니터링 / 커뮤니티·CS / 백업·QA |
 
 ## 매일 업데이트하는 법
 
@@ -29,15 +40,20 @@
   "weather":  { "summary": "맑음 2~11℃", "air": "초미세먼지 보통" },
   "nextUp":   { "time": "09:30", "title": "X 게시물 발행 · EN-20", "note": "...", "view": "channels" },
 
-  // 6개 폰 피클 팀 — 폰별 상태 보고가 오면 해당 멤버만 고치면 됩니다.
+  // 12-Phone HQ 팀 — 총괄 2(group:"exec") + 직원 10(group:"staff").
+  // 폰별 상태 보고가 오면 해당 멤버만 고치면 됩니다.
+  // status: active(가동 중) / linked(연결 완료) / wait(대기 중) / pending(슬롯 대기)
   "team": [
     { "id": "aqua", "name": "아쿠아", "handle": "@choihyeogjae5", "initials": "ㅇ",
-      "color": "#9C81DB", "role": "비서총괄 (Chief of Staff)", "device": "이 폰",
-      "duty": "비서실 총괄 — 스케줄·발행·SNS·브리핑 · 6대 팀 조율",
+      "color": "#9C81DB", "role": "비서총괄 (Chief of Staff)", "group": "exec", "device": "이 폰",
+      "duty": "비서실 총괄 — 12-Phone HQ(총괄 2 + 직원 10) 지휘·보고",
       "progress": "오늘 자동 스케줄 10건 대기",
-      "status": "active", "statusText": "가동 중" }
-    // 확정 역할 구도 — 아쿠아 @choihyeogjae5 = 비서총괄(Chief of Staff) / 최○○ @choihyeogjae6 = 기획총괄(Chief Planning Lead)
-    // status: active(가동 중) / linked(연결 완료) / wait(대기 중)
+      "status": "active", "statusText": "가동 중" },
+    { "id": "slot05", "slot": "Staff #05", "name": "Staff #05", "handle": "미배정", "initials": "05",
+      "color": "#B7A48C", "role": "SNS·숏폼", "group": "staff", "device": "슬롯 05",
+      "duty": "직무 예시 — SNS·숏폼",
+      "progress": "새 폰 연결 시 team의 slot05 객체만 채우면 즉시 편입",
+      "status": "pending", "statusText": "슬롯 대기" }
   ],
 
   // 팀 간 소통 로그 — 최신 항목을 위에.
@@ -69,11 +85,18 @@
 - `monitor.backoffice`는 메인폰 백오피스 자동화 목록(`nm`·`mt`·`kv`·`st`), `monitor.stats`·`notes`는 이 폰 자동화·알림입니다.
 - 체크박스(직접 할 일)는 `localStorage`(`aqua-office-todos-v1`, 키는 `날짜#id`)에 저장되고, 파일로 열어 저장이 막히면 메모리 폴백으로 같은 세션 동안은 유지됩니다. `fullDate`를 바꾸면 새 날짜로 초기화됩니다.
 
+## 새 폰을 슬롯에 편입하는 법
+
+1. `team` 배열에서 빈 슬롯(`"id": "slot05"` ~ `"slot10"`) 하나를 고릅니다. 슬롯이 모자라면 `slot11` 식으로 같은 형태를 추가하면 됩니다.
+2. 그 객체의 `name`·`handle`·`initials`·`color`·`role`·`device`·`duty`·`progress`를 새 폰 정보로 채웁니다.
+3. `status`를 `pending` → `active`(또는 `linked`)로, `statusText`를 `슬롯 대기` → `가동 중`(또는 `연결 완료`)로 바꿉니다.
+4. 헤더 칩·홈 팀 카드·팀 탭의 `직원 n/10 연결 (n슬롯 대기)` 수치는 자동으로 다시 계산됩니다. 별도 숫자 수정은 필요 없습니다.
+
 ## 구조
 
-- 상단: 제목/날짜/업데이트 시각 + 팀 연결 칩 + 서울 날씨·미세먼지 칩
-- 홈: 아이소메트릭 방(클릭 4구역) → 요약 배지 4개 → **👥 6개 폰 피클 팀 카드** → 다음 일정 → 확인할 것
+- 상단: 제목/날짜/업데이트 시각 + 팀 연결 칩(`12-Phone HQ · 총괄 2 · 직원 4/10 연결`) + 서울 날씨·미세먼지 칩
+- 홈: 아이소메트릭 방(클릭 4구역) → 요약 배지 4개 → **👥 12-Phone HQ 팀 카드**(총괄 2 / 직원 10 · 슬롯 6 대기) → 다음 일정 → 확인할 것
 - 탭: 홈 / 팀 / 소설 / 채널 / 할 일 (모니터는 책상 핫스팟·"모니터 전체 ›"로 진입)
-- 팀 탭: 연결 상태 게이지 → 팀원 6대 카드 → 💬 팀 간 소통·협업 로그
+- 팀 탭: 연결 상태 게이지(6/12 · 50%) → **총괄 2대(지휘부)** → **직원 10대(연결 4 · 슬롯 대기 6)** → 💬 팀 간 소통·협업 로그
 - 소설 탭: 폰별 구분선(이 폰 / 메인폰 / 신영 폰) 아래 작품 그룹 · 채널 탭: 폰별 17개 채널
 - 할 일 탭: 전 폰 통합 자동 스케줄 타임라인 + 직접 조치 체크리스트 · 모니터 탭: 이 폰 자동화 실적 + 메인폰 백오피스 4종 + 알림

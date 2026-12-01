@@ -309,6 +309,13 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;ba
 .member .prg{font-size:10.5px;color:var(--muted);margin-top:2px;letter-spacing:-.2px;line-height:1.4}
 .member .rt2{flex:none;text-align:right;display:flex;flex-direction:column;gap:4px;align-items:flex-end}
 .member .dv{font-size:9px;color:#B5A593;letter-spacing:-.1px;white-space:nowrap}
+.member.slot{background:#FCFAF6;border-style:dashed;border-color:#E3D6C2}
+.member.slot .nm2{color:#8D7A64}
+.member.slot .duty{color:#7A6A57}
+.member.slot .av{box-shadow:none;color:#fff}
+.grpl{font-size:9.5px;font-weight:800;color:#A08B72;letter-spacing:-.2px;margin:3px 2px 6px}
+.tchip.dim{opacity:.7}
+.hqsum{display:block;font-size:10.5px;font-weight:700;color:#6E5AAE;background:linear-gradient(140deg,#F5F0FC,#FBF7F1);border:1px solid #E6DBF8;border-radius:11px;padding:7px 9px;margin-top:7px;letter-spacing:-.2px;line-height:1.45}
 .comm{display:flex;gap:9px;padding:10px 0;border-bottom:1px dashed #EFE3D4}
 .comm:last-child{border-bottom:0;padding-bottom:0}
 .comm:first-of-type{padding-top:2px}
@@ -349,7 +356,7 @@ nav.tabbar button:active{background:#F6EFE3}
       <div class="logo" id="logo">ㅇ</div>
       <div>
         <div class="hd-title" id="hd-title">아쿠아 비서실</div>
-        <div class="hd-sub" id="hd-sub">피클 통합 HQ · 6개 폰 워크룸</div>
+        <div class="hd-sub" id="hd-sub">피클 통합 HQ · 12-Phone HQ (총괄 2 + 직원 10)</div>
       </div>
       <div class="hd-date" id="hd-date"><b>—</b>—</div>
     </div>
@@ -402,8 +409,8 @@ nav.tabbar button:active{background:#F6EFE3}
 <script id="office-data" type="application/json">
 {
   "meta": {
-    "title": "아쿠아 비서실", "subtitle": "피클 통합 HQ · 6개 폰 워크룸 · 채널 17개", "date": "2026-12-01 (화)",
-    "fullDate": "2026-12-01", "updatedAt": "09:52", "timezone": "Asia/Seoul"
+    "title": "아쿠아 비서실", "subtitle": "피클 통합 HQ · 12-Phone HQ (총괄 2 + 직원 10) · 채널 17개", "date": "2026-12-01 (화)",
+    "fullDate": "2026-12-01", "updatedAt": "10:00", "timezone": "Asia/Seoul"
   },
   "weather": {
     "icon": "☀️", "summary": "맑음 3~13℃", "air": "초미세먼지 나쁨", "airIcon": "😷"
@@ -414,39 +421,79 @@ nav.tabbar button:active{background:#F6EFE3}
   },
   "team": [
     {
-      "id": "aqua", "name": "아쿠아", "handle": "@choihyeogjae5", "initials": "ㅇ", "color": "#9C81DB", "role": "비서총괄 (Chief of Staff)",
-      "device": "이 폰", "duty": "비서실 총괄 — 스케줄·발행·SNS·브리핑 · 6대 팀 조율", "progress": "오늘 자동 스케줄 25건 · 팀 6대 상태 취합 · 이 폰 4개 채널 발행",
+      "id": "aqua", "name": "아쿠아", "handle": "@choihyeogjae5", "initials": "ㅇ", "color": "#9C81DB", "role": "비서총괄 (Chief of Staff)", "group": "exec",
+      "device": "이 폰", "duty": "비서실 총괄 — 스케줄·발행·SNS·브리핑 · 12-Phone HQ(총괄 2 + 직원 10) 지휘·보고", "progress": "오늘 자동 스케줄 25건 · 직원 4/10 연결 취합 · 이 폰 4개 채널 발행",
       "status": "active", "statusText": "가동 중"
     },
     {
-      "id": "owner", "name": "최○○", "handle": "@choihyeogjae6", "initials": "최", "color": "#C3A27E", "role": "기획총괄 (Chief Planning Lead)",
+      "id": "owner", "name": "최○○", "handle": "@choihyeogjae6", "initials": "최", "color": "#C3A27E", "role": "기획총괄 (Chief Planning Lead)", "group": "exec",
       "device": "메인폰", "duty": "기획 총괄 — 샤오홍슈·대만Meta·페북2·X2·웹소설3·백오피스", "progress": "샤오홍슈 팔로워 82·Threads 5,787뷰·웹소설 3작품 연재 중",
       "status": "active", "statusText": "10대 채널 가동"
     },
     {
-      "id": "sinyeong", "name": "신영", "handle": "@sinyeong4", "initials": "신", "color": "#7FA9C9", "role": "집필",
+      "id": "sinyeong", "slot": "Staff #01", "name": "신영", "handle": "@sinyeong4", "initials": "신", "color": "#7FA9C9", "role": "집필", "group": "staff",
       "device": "신영 폰", "duty": "샤오홍슈·X맛집·몽골페북·문명전쟁·글로벌",
       "progress": "문명전쟁 61화(62~80화 비축) · X 40호(Cloudflare 대기) · 샤오홍슈 재개 대기", "status": "active",
       "statusText": "61화 공개 · 2곳 대기"
     },
     {
-      "id": "laikis", "name": "라이킷", "handle": "@laikis5", "initials": "킷", "color": "#6FA98A", "role": "해외 번역",
+      "id": "laikis", "slot": "Staff #02", "name": "라이킷", "handle": "@laikis5", "initials": "킷", "color": "#6FA98A", "role": "해외 번역", "group": "staff",
       "device": "라이킷 폰", "duty": "해외소설 영문 번역 60편",
       "progress": "60편 완료 — 겜판 25~53화 · 로판 25~55화 · 추가 채널 공유 범위 확인 요청 중", "status": "active",
       "statusText": "번역 60편 완료"
     },
     {
-      "id": "ledis", "name": "레딧", "handle": "@ledis7", "initials": "레", "color": "#D9954B", "role": "집필",
+      "id": "ledis", "slot": "Staff #03", "name": "레딧", "handle": "@ledis7", "initials": "레", "color": "#D9954B", "role": "집필", "group": "staff",
       "device": "레딧 폰", "duty": "겜판 54~58화 집필 배정", "progress": "배정 완료 · 상대 폰 연락처 추가 대기 중", "status": "wait",
       "statusText": "대기 중"
     },
     {
-      "id": "lailla", "name": "라일라", "handle": "@lailla5", "initials": "라", "color": "#D08CA6", "role": "집필",
+      "id": "lailla", "slot": "Staff #04", "name": "라일라", "handle": "@lailla5", "initials": "라", "color": "#D08CA6", "role": "집필", "group": "staff",
       "device": "라일라 폰", "duty": "로판 56~60화 집필 배정", "progress": "배정 완료 · 상대 폰 연락처 추가 대기 중", "status": "wait",
       "statusText": "대기 중"
+    },
+    {
+      "id": "slot05", "slot": "Staff #05", "name": "Staff #05", "handle": "미배정", "initials": "05", "color": "#B7A48C", "role": "SNS·숏폼", "group": "staff",
+      "device": "슬롯 05", "duty": "직무 예시 — SNS·숏폼 (릴스·쇼츠 기획·편집·업로드)",
+      "progress": "새 폰 연결 시 team의 slot05 객체만 채우면 즉시 편입", "status": "pending",
+      "statusText": "슬롯 대기"
+    },
+    {
+      "id": "slot06", "slot": "Staff #06", "name": "Staff #06", "handle": "미배정", "initials": "06", "color": "#A6B49B", "role": "해외번역", "group": "staff",
+      "device": "슬롯 06", "duty": "직무 예시 — 해외번역 (2차 언어권·신규 플랫폼 확장)",
+      "progress": "새 폰 연결 시 team의 slot06 객체만 채우면 즉시 편입", "status": "pending",
+      "statusText": "슬롯 대기"
+    },
+    {
+      "id": "slot07", "slot": "Staff #07", "name": "Staff #07", "handle": "미배정", "initials": "07", "color": "#B4A6C8", "role": "웹소설 윤문", "group": "staff",
+      "device": "슬롯 07", "duty": "직무 예시 — 웹소설 윤문 (4,500자·개연성·문체 교정)",
+      "progress": "새 폰 연결 시 team의 slot07 객체만 채우면 즉시 편입", "status": "pending",
+      "statusText": "슬롯 대기"
+    },
+    {
+      "id": "slot08", "slot": "Staff #08", "name": "Staff #08", "handle": "미배정", "initials": "08", "color": "#C0A48F", "role": "리서치·모니터링", "group": "staff",
+      "device": "슬롯 08", "duty": "직무 예시 — 리서치·모니터링 (트렌드·경쟁작·채널 지표)",
+      "progress": "새 폰 연결 시 team의 slot08 객체만 채우면 즉시 편입", "status": "pending",
+      "statusText": "슬롯 대기"
+    },
+    {
+      "id": "slot09", "slot": "Staff #09", "name": "Staff #09", "handle": "미배정", "initials": "09", "color": "#A7B4BC", "role": "커뮤니티·CS", "group": "staff",
+      "device": "슬롯 09", "duty": "직무 예시 — 커뮤니티·CS (댓글·문의·팔로워 응대)",
+      "progress": "새 폰 연결 시 team의 slot09 객체만 채우면 즉시 편입", "status": "pending",
+      "statusText": "슬롯 대기"
+    },
+    {
+      "id": "slot10", "slot": "Staff #10", "name": "Staff #10", "handle": "미배정", "initials": "10", "color": "#BCA7A7", "role": "백업·QA", "group": "staff",
+      "device": "슬롯 10", "duty": "직무 예시 — 백업·QA (원고·발행분 검수, 드라이브 백업)",
+      "progress": "새 폰 연결 시 team의 slot10 객체만 채우면 즉시 편입", "status": "pending",
+      "statusText": "슬롯 대기"
     }
   ],
   "comms": [
+    {
+      "time": "오늘 09:58", "from": "최○○ (@choihyeogjae6)", "to": "아쿠아", "kind": "구조 지시", "ok": true,
+      "text": "12대 확장형 구조(총괄 2 + 직원 최대 10) 지시 전달 및 6-Phone HQ 지휘·보고 프로토콜 수신"
+    },
     {
       "time": "오늘 09:45", "from": "최○○ (@choihyeogjae6)", "to": "아쿠아", "kind": "역할 확정", "ok": true,
       "text": "역할 구도 확정 (비서총괄 @choihyeogjae5 · 기획총괄 @choihyeogjae6) 및 한신·카르마·나노슈트 통합본 빌드·드라이브 백업 착수"
@@ -1164,13 +1211,14 @@ nav.tabbar button:active{background:#F6EFE3}
     $("#nextup-wrap").appendChild(w);
   }
 
-  /* ── 6개 폰 피클 팀 ─────────────────────────── */
+  /* ── 12-Phone HQ 피클 팀 (총괄 2 + 직원 10) ─────── */
   var team = DATA.team || [];
   var comms = DATA.comms || [];
   var ST = {
     active: { c: "#6FA98A", label: "가동 중", cls: "ok" },
     linked: { c: "#7E63C4", label: "연결 완료", cls: "info" },
-    wait: { c: "#D9954B", label: "대기 중", cls: "wait" }
+    wait: { c: "#D9954B", label: "대기 중", cls: "wait" },
+    pending: { c: "#C7B6A2", label: "슬롯 대기", cls: "wait" }
   };
   function avHTML(m, cls){
     var s = ST[m.status] || { c: "#C7B6A2" };
@@ -1178,11 +1226,43 @@ nav.tabbar button:active{background:#F6EFE3}
       esc(m.initials || (m.name || "?").charAt(0)) +
       '<span class="sd" style="background:' + s.c + '"></span></span>';
   }
-  var counts = { active: 0, linked: 0, wait: 0 };
+  var counts = { active: 0, linked: 0, wait: 0, pending: 0 };
   team.forEach(function(m){ counts[m.status] = (counts[m.status] || 0) + 1; });
+  var execs = team.filter(function(m){ return m.group === "exec"; });
+  var staff = team.filter(function(m){ return m.group !== "exec"; });
+  var staffLinked = staff.filter(function(m){ return m.status === "active" || m.status === "linked"; }).length;
+  var slotOpen = staff.filter(function(m){ return m.status === "pending"; }).length;
+  var hqSummary = "총괄 " + execs.length + " (비서총괄·기획총괄) · 직원 " + staffLinked + "/" + staff.length +
+    " 연결 (" + slotOpen + "슬롯 대기)";
+  var teamStatHTML = '<div class="tstat">' +
+    '<span class="st ok">가동 ' + counts.active + '대</span>' +
+    '<span class="st info">연결 ' + counts.linked + '대</span>' +
+    '<span class="st wait">대기 ' + counts.wait + '대</span>' +
+    '<span class="st" style="background:#F1EADF;color:#8A7358">슬롯 대기 ' + counts.pending + '</span>' +
+    '<span class="st" style="background:#F6EEE1;color:#8A7358">총 ' + team.length + '대</span></div>';
+  function memHTML(m){
+    var s = ST[m.status] || {};
+    var slot = m.status === "pending";
+    var cls2 = slot ? "slot" : (m.status === "wait" ? "wait" : "");
+    return '<div class="member ' + cls2 + '">' + avHTML(m, "big") +
+      '<div class="who"><div class="nm2">' + esc(m.name) +
+      '<span class="st ' + (s.cls || "") + '">' + esc(m.statusText || s.label) + '</span></div>' +
+      '<div class="hd">' + esc(m.handle) + ' · ' + esc(m.role) +
+      (m.slot && !slot ? ' · ' + esc(m.slot) : '') + '</div>' +
+      '<div class="duty">' + esc(m.duty) + '</div>' +
+      (m.progress ? '<div class="prg">' + esc(m.progress) + '</div>' : '') +
+      '</div><div class="rt2"><div class="dv">' + esc(m.device || "") + '</div></div></div>';
+  }
+  function chipRowHTML(list){
+    return '<div class="trow">' + list.map(function(m){
+      return '<button class="tchip' + (m.status === "pending" ? " dim" : "") + '" type="button" data-m="' + esc(m.id) + '">' + avHTML(m) +
+        '<span class="nm3">' + esc(m.name) + '</span><span class="rl">' + esc(m.role) + '</span></button>';
+    }).join("") + '</div>';
+  }
 
   if (team.length) {
-    var topchip = el("span", "chip", "👥 " + (counts.active + counts.linked) + "/" + team.length + " 연결");
+    var topchip = el("span", "chip", "👥 12-Phone HQ · 총괄 " + execs.length + " · 직원 " + staffLinked + "/" + staff.length + " 연결");
+    topchip.title = hqSummary;
     topchip.style.cssText += ";background:linear-gradient(140deg,#F3ECFD,#FBF5EA);border-color:#E4D8F6;color:#6E5AAE";
     var hc = $("#hd-chips");
     hc.insertBefore(topchip, hc.firstChild);
@@ -1192,17 +1272,12 @@ nav.tabbar button:active{background:#F6EFE3}
 
   if (team.length) {
     var tc = el("div", "card teamcard");
-    tc.innerHTML = '<div class="sect"><h2>👥 6개 폰 피클 팀 · 실시간 워크룸</h2>' +
+    tc.innerHTML = '<div class="sect"><h2>👥 12-Phone HQ 팀 · 실시간 워크룸</h2>' +
       '<button class="more" type="button">전체 ›</button></div>' +
-      '<div class="trow">' + team.map(function(m){
-        return '<button class="tchip" type="button" data-m="' + esc(m.id) + '">' + avHTML(m) +
-          '<span class="nm3">' + esc(m.name) + '</span><span class="rl">' + esc(m.role) + '</span></button>';
-      }).join("") + '</div>' +
-      '<div class="tstat" style="margin-top:9px">' +
-      '<span class="st ok">가동 ' + counts.active + '대</span>' +
-      '<span class="st info">연결 ' + counts.linked + '대</span>' +
-      '<span class="st wait">대기 ' + counts.wait + '대</span>' +
-      '<span class="st" style="background:#F6EEE1;color:#8A7358">총 ' + team.length + '대</span></div>';
+      '<div class="grpl">🏛 총괄 ' + execs.length + '대 — 지휘부</div>' + chipRowHTML(execs) +
+      '<div class="grpl">🧑‍💼 직원 ' + staff.length + '대 — 연결 ' + staffLinked + ' · 슬롯 대기 ' + slotOpen + '</div>' + chipRowHTML(staff) +
+      '<span class="hqsum">' + esc(hqSummary) + '</span>' +
+      '<div style="margin-top:9px">' + teamStatHTML + '</div>';
     tc.querySelector(".more").addEventListener("click", function(){ go("team"); });
     Array.prototype.forEach.call(tc.querySelectorAll(".tchip"), function(b){
       b.addEventListener("click", function(){ go("team"); });
@@ -1213,36 +1288,26 @@ nav.tabbar button:active{background:#F6EFE3}
   if (team.length) {
     var vT = $("#view-team");
     var headT = el("div", "viewhead");
-    headT.innerHTML = '<div class="bi">👥</div><div><h1>6개 폰 피클 팀</h1>' +
-      '<p>실시간 워크룸 · 가동 ' + counts.active + ' · 연결 ' + counts.linked + ' · 대기 ' + counts.wait + '</p></div>' +
+    headT.innerHTML = '<div class="bi">👥</div><div><h1>12-Phone HQ 피클 팀</h1>' +
+      '<p>총괄 2 + 직원 최대 10 · 가동 ' + counts.active + ' · 연결 ' + counts.linked + ' · 슬롯 대기 ' + counts.pending + '</p></div>' +
       '<button class="back" type="button">홈 ›</button>';
     headT.querySelector(".back").addEventListener("click", function(){ go("home"); });
     vT.appendChild(headT);
 
     var linkN = counts.active + counts.linked;
-    var pendN = counts.wait;
     var pct = Math.round(linkN / team.length * 100);
     var sumCard = el("div", "card");
     sumCard.innerHTML = '<div class="sect"><h2>🛰 연결 상태</h2><span class="cnt">' + linkN + '/' + team.length + ' 연결</span></div>' +
       '<div class="prog"><div class="bar"><i style="width:' + pct + '%"></i></div><span class="pt">' + pct + '%</span></div>' +
-      '<div class="tstat"><span class="st ok">가동 ' + counts.active + '대</span>' +
-      '<span class="st info">연결 ' + counts.linked + '대</span>' +
-      '<span class="st wait">대기 ' + counts.wait + '대</span>' +
-      '<span class="st" style="background:#F6EEE1;color:#8A7358">총 ' + team.length + '대</span></div>';
+      '<div class="hqsum" style="margin:0 0 9px">' + esc(hqSummary) + '</div>' +
+      teamStatHTML;
     vT.appendChild(sumCard);
 
     var memCard = el("div", "card");
-    memCard.innerHTML = '<div class="sect"><h2>🧑‍💼 팀원 ' + team.length + '대</h2><span class="cnt">역할 · 진행</span></div>' +
-      team.map(function(m){
-        var s = ST[m.status] || {};
-        return '<div class="member ' + (m.status === "wait" ? "wait" : "") + '">' + avHTML(m, "big") +
-          '<div class="who"><div class="nm2">' + esc(m.name) +
-          '<span class="st ' + s.cls + '">' + esc(m.statusText || s.label) + '</span></div>' +
-          '<div class="hd">' + esc(m.handle) + ' · ' + esc(m.role) + '</div>' +
-          '<div class="duty">' + esc(m.duty) + '</div>' +
-          (m.progress ? '<div class="prg">' + esc(m.progress) + '</div>' : '') +
-          '</div><div class="rt2"><div class="dv">' + esc(m.device || "") + '</div></div></div>';
-      }).join("");
+    memCard.innerHTML = '<div class="sect"><h2>🏛 총괄 ' + execs.length + '대</h2><span class="cnt">지휘부 · 비서총괄·기획총괄</span></div>' +
+      execs.map(memHTML).join("") +
+      '<div class="sect" style="margin-top:15px"><h2>🧑‍💼 직원 ' + staff.length + '대</h2><span class="cnt">연결 ' + staffLinked + ' · 슬롯 대기 ' + slotOpen + '</span></div>' +
+      staff.map(memHTML).join("");
     vT.appendChild(memCard);
 
     if (comms.length) {
@@ -1261,7 +1326,7 @@ nav.tabbar button:active{background:#F6EFE3}
     var tNote = el("div", "card flat");
     tNote.innerHTML = '<div class="row" style="background:#FFFDF9"><div style="flex:1">' +
       '<div class="nm">🔄 이 화면은 팀 공유 보드입니다</div>' +
-      '<div class="mt">각 폰 피클이 상태 보고를 보내면 <code>office-data</code>의 <code>team</code>·<code>comms</code>만 갱신하면 이 화면이 즉시 바뀝니다.</div>' +
+      '<div class="mt">각 폰 피클이 상태 보고를 보내면 <code>office-data</code>의 <code>team</code>·<code>comms</code>만 갱신하면 이 화면이 즉시 바뀝니다. 새 폰이 합류하면 해당 <code>slotNN</code> 객체(이름·핸들·역할·<code>status</code>)만 채우면 바로 편입됩니다.</div>' +
       '</div></div>';
     vT.appendChild(tNote);
   }
