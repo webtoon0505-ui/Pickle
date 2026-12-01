@@ -409,756 +409,1605 @@ nav.tabbar button:active{background:#F6EFE3}
      ══════════════════════════════════════════════════════════ -->
 <script id="office-data" type="application/json">
 {
-  "meta": {
-    "title": "아쿠아 비서실", "subtitle": "12-Phone HQ (총괄 2 + 직원 10)", "date": "2026-12-01 (화)",
-    "fullDate": "2026-12-01", "updatedAt": "10:40", "timezone": "Asia/Seoul"
+ "meta": {
+  "title": "아쿠아 비서실",
+  "subtitle": "12-Phone HQ (총괄 2 + 직원 10)",
+  "date": "2026-12-02 (수)",
+  "fullDate": "2026-12-02",
+  "updatedAt": "06:10",
+  "timezone": "Asia/Seoul"
+ },
+ "weather": {
+  "icon": "☁️",
+  "summary": "흐림 3~13℃ · 밤 비 76%",
+  "air": "미세먼지 좋음 (PM10 23)",
+  "airIcon": "🌿"
+ },
+ "nextUp": {
+  "time": "08:20",
+  "title": "문명전쟁 64화 공개 (@sinyeong4)",
+  "note": "오늘 첫 슬롯 — 09:00 뷰티(레딧·라일라) · 09:30 X EN-21 · 10:00 페북 [23편] · 10:30 대만 기사 · 11:30 해외 28·27화 · 13:00 쓰레드 W3",
+  "view": "schedule"
+ },
+ "team": [
+  {
+   "id": "aqua",
+   "name": "아쿠아",
+   "handle": "@choihyeogjae5",
+   "initials": "ㅇ",
+   "color": "#9C81DB",
+   "role": "비서총괄 (Chief of Staff)",
+   "group": "exec",
+   "device": "이 폰",
+   "duty": "비서실 총괄 — 스케줄·발행·SNS·브리핑 · 12-Phone HQ(총괄 2 + 직원 10) 지휘·보고",
+   "progress": "12-02 06:00 아침 동기화 완료 · 직원 9대 보고 취합 · 이 폰 4채널 유지",
+   "status": "active",
+   "statusText": "가동 중"
   },
-  "weather": {
-    "icon": "☀️", "summary": "맑음 3~13℃", "air": "초미세먼지 나쁨", "airIcon": "😷"
+  {
+   "id": "owner",
+   "name": "최○○",
+   "handle": "@choihyeogjae6",
+   "initials": "최",
+   "color": "#C3A27E",
+   "role": "기획총괄 (Chief Planning Lead)",
+   "group": "exec",
+   "device": "메인폰",
+   "duty": "기획 총괄 — 샤오홍슈·대만Meta·페북2·X2·웹소설3·백오피스",
+   "progress": "12-01 19시 대만 Threads(30일 5,883뷰)·몽골 페북 발행 · 20시 IG·22시 정리 크레딧 소진 미실행 → 오늘 22:00 반영",
+   "status": "active",
+   "statusText": "9채널 · 2건 이월"
   },
-  "nextUp": {
-    "time": "11:30", "title": "해외 소설 25~27화 발행", "note": "오늘 10:36 페이스북 대만어 기사 발행 완료 · 그다음 — 12:00 플라우드 동기화 · 12:20 문명전쟁 62화 · 12:30 샤오홍슈 · 13:00 쓰레드 W2",
-    "view": "channels"
+  {
+   "id": "sinyeong",
+   "slot": "Staff #01",
+   "name": "신영",
+   "handle": "@sinyeong4",
+   "initials": "신",
+   "color": "#7FA9C9",
+   "role": "집필",
+   "group": "staff",
+   "device": "신영 폰",
+   "duty": "문명전쟁·카르마·X맛집·샤오홍슈·글로벌",
+   "progress": "문명전쟁 63화(609,198자·조회 186·선호 4) · 08:20 64화 · X 41·42호 · 카르마 440화 수령",
+   "status": "active",
+   "statusText": "63화 공개 · 64화 08:20"
   },
-  "team": [
+  {
+   "id": "laikis",
+   "slot": "Staff #02",
+   "name": "라이킷",
+   "handle": "@laikis5",
+   "initials": "킷",
+   "color": "#6FA98A",
+   "role": "해외 번역",
+   "group": "staff",
+   "device": "라이킷 폰",
+   "duty": "해외소설 영문 번역·X 일본어·인스타·몽골 페북·스레드 세일즈",
+   "progress": "번역 60편 완료 · X @li30w9 14트윗(라벨 3일째) · IG 2회 · 몽골 FB 2회 · 리드 9건",
+   "status": "active",
+   "statusText": "번역 60편 · 라벨 3일"
+  },
+  {
+   "id": "ledis",
+   "slot": "Staff #03",
+   "name": "레딧",
+   "handle": "@ledis7",
+   "initials": "레",
+   "color": "#D9954B",
+   "role": "집필",
+   "group": "staff",
+   "device": "레딧 폰",
+   "duty": "겜판·광개토 원고 · 뷰티 3채널 · 문명전쟁 릴스",
+   "progress": "뷰티 3채널 6건 · X 답글 11건 · 문명전쟁 4화 릴스 · 겜판 54~58화·윤문 40편 납품",
+   "status": "active",
+   "statusText": "겜판 5편 납품"
+  },
+  {
+   "id": "lailla",
+   "slot": "Staff #04",
+   "name": "라일라",
+   "handle": "@lailla5",
+   "initials": "라",
+   "color": "#D08CA6",
+   "role": "집필",
+   "group": "staff",
+   "device": "라일라 폰",
+   "duty": "로판·악녀·칭기즈칸 릴스 · 뷰티 3채널",
+   "progress": "뷰티 6편 · 악녀 5화 FB · 칭기즈칸 4화 FB/YT · 악녀 61~65화 비축",
+   "status": "wait",
+   "statusText": "비축 완료 · 블로커 2"
+  },
+  {
+   "id": "lyui5",
+   "slot": "Staff #05",
+   "name": "류이",
+   "handle": "@lyui5",
+   "initials": "류이",
+   "color": "#8FA9BF",
+   "role": "영문·웹소설",
+   "group": "staff",
+   "device": "류이 폰",
+   "duty": "Medium·Substack·엔젤테이머·샤오홍슈·Threads·몽골 페북",
+   "progress": "엔젤테이머 38화 · 샤오홍슈 제50호 · Threads 30일 9,390뷰 · 몽골 페북 22호 · X 일시중지",
+   "status": "active",
+   "statusText": "7채널 · X 중지"
+  },
+  {
+   "id": "finelee",
+   "slot": "Staff #06",
+   "name": "Finelee",
+   "handle": "@finelee9",
+   "initials": "F",
+   "color": "#A6B49B",
+   "role": "검수·리서치",
+   "group": "staff",
+   "device": "Finelee 폰",
+   "duty": "웹소설 교차 검수·리서치 · X·페북·샤오홍슈·Threads",
+   "progress": "X @glasswater2rfd 384 posts · 페북 Seoul Glow · 샤오홍슈 주간 1.1만 노출 · Threads SMS 인증 대기",
+   "status": "active",
+   "statusText": "4채널 · 1 대기"
+  },
+  {
+   "id": "lyui7",
+   "slot": "Staff #07",
+   "name": "류이",
+   "handle": "@lyui7",
+   "initials": "류이",
+   "color": "#B4A6C8",
+   "role": "집필",
+   "group": "staff",
+   "device": "류이 폰",
+   "duty": "칭기즈칸·조선 in time·X·Threads·샤오홍슈·레딧·파우더룸",
+   "progress": "칭기즈칸 60~62화(조회 994) · 조선 in time 50~52화(397) · Threads 60,836뷰·팔로워 105",
+   "status": "active",
+   "statusText": "9채널 · 라벨 8일"
+  },
+  {
+   "id": "piting28",
+   "slot": "Staff #08",
+   "name": "피팅2",
+   "handle": "@piting28",
+   "initials": "피2",
+   "color": "#C0A48F",
+   "role": "숏폼·바이럴",
+   "group": "staff",
+   "device": "피팅2 폰",
+   "duty": "숏폼 스크립트·자막·바이럴 훅 · 샤오홍슈·Threads·TikTok",
+   "progress": "14:00 틱톡·15:00 쓰레드 발행 · 샤오홍슈·블로그 감시 · 플레이북 3종 수령",
+   "status": "active",
+   "statusText": "숏폼 2건 발행"
+  },
+  {
+   "id": "piting17",
+   "slot": "Staff #09",
+   "name": "피팅1",
+   "handle": "@piting17",
+   "initials": "피1",
+   "color": "#A7B4BC",
+   "role": "채널 운영",
+   "group": "staff",
+   "device": "피팅1 폰",
+   "duty": "채널 현황 보고 요청 후 회신 대기",
+   "progress": "12-01 현황 회신 요청 → 미회신(전 채널 미확인)",
+   "status": "wait",
+   "statusText": "회신 대기"
+  },
+  {
+   "id": "slot10",
+   "slot": "Staff #10",
+   "name": "Staff #10",
+   "handle": "미등록",
+   "initials": "10",
+   "color": "#BCA7A7",
+   "role": "12번째 폰",
+   "group": "staff",
+   "device": "슬롯 10",
+   "duty": "QR·핸들 미등록 — 등록 시 편입",
+   "progress": "12번째 폰 미등록 · 계정 없음",
+   "status": "pending",
+   "statusText": "슬롯 대기"
+  }
+ ],
+ "comms": [
+  {
+   "time": "오늘 06:07",
+   "from": "최○○ (@choihyeogjae6)",
+   "to": "아쿠아",
+   "kind": "추가 지시",
+   "ok": true,
+   "text": "카르마 기준 440화(346~360화 아님) · 메인폰 12-01 19시 대만 Threads(5,883뷰·팔로워 7)·몽골 페북(팔로워 0·팔로잉 3) 발행, 20시 IG·22시 정리는 크레딧 소진 미실행 → 오늘 22:00 반영"
+  },
+  {
+   "time": "오늘 06:07",
+   "from": "아쿠아",
+   "to": "기획총괄",
+   "kind": "총괄보고",
+   "ok": true,
+   "text": "12-01 직원 폰 9대 일일 총괄보고 1건 전달 — 원고·번역 납품 5건, SNS 발행 6대, 인프라 한도 2건"
+  },
+  {
+   "time": "어제 22:37",
+   "from": "신영 (@sinyeong4)",
+   "to": "아쿠아",
+   "kind": "완료 보고",
+   "ok": true,
+   "text": "문명전쟁 63화 등록(7,647자·17쪽·해시 일치) — 총 63화·609,198자·조회 186·좋아요 2·선호작 4 · 12-02 08:20 64화 예정"
+  },
+  {
+   "time": "어제 21:43",
+   "from": "라이킷 (@laikis5)",
+   "to": "아쿠아",
+   "kind": "마감 보고",
+   "ok": true,
+   "text": "X 14트윗(라벨 3일째·외부 소통 0) · 샤오홍슈 1건 · IG 2회 · 몽골 FB 2회 · 스레드 리드 9건 · 번역 60편 납품"
+  },
+  {
+   "time": "어제 21:37",
+   "from": "라일라 (@lailla5)",
+   "to": "아쿠아",
+   "kind": "마감 보고",
+   "ok": true,
+   "text": "뷰티 6편 · 악녀 5화 FB · 칭기즈칸 4화 FB/YT · 악녀 61~65화 비축 · 블로커 2건(@ersha_villainess 비활성·유튜브 썸네일 인증)"
+  },
+  {
+   "time": "어제 21:35",
+   "from": "레딧 (@ledis7)",
+   "to": "아쿠아",
+   "kind": "마감 보고",
+   "ok": true,
+   "text": "뷰티 3채널 6건 · X 영어 답글 11건 · 문명전쟁 4화 인스타·샤오홍슈 · 겜판 54~58화·광개토 윤문 40편 납품"
+  },
+  {
+   "time": "어제 21:32",
+   "from": "류이 (@lyui7)",
+   "to": "아쿠아",
+   "kind": "마감 보고",
+   "ok": false,
+   "text": "문피아 60~62화·네이버 50~52화·레딧 10건·샤오홍슈 EP.09·Threads 60,836뷰 · 블로커 3건(X 라벨 8일·몽골 캡차 2일·EP.09 색인 미노출)"
+  },
+  {
+   "time": "어제 15:51",
+   "from": "아쿠아",
+   "to": "피팅2 (@piting28)",
+   "kind": "자료 전달",
+   "ok": true,
+   "text": "플레이북 3종(쓰레드 규칙·바이럴 분석 2종) 전달 · 숏폼 훅 전담 유지"
+  },
+  {
+   "time": "어제 13:55",
+   "from": "기획총괄 (@choihyeogjae6)",
+   "to": "아쿠아",
+   "kind": "개편 지시",
+   "ok": true,
+   "text": "SNS 탭 플랫폼별 묶음 · 계정명+담당 폰+이메일(공개본 마스킹/Drive 원문) · 정지·미보유 상태 표기 기준 확정"
+  }
+ ],
+ "rooms": [
+  {
+   "id": "novel",
+   "icon": "📚",
+   "name": "웹소설 연재실",
+   "where": "책장",
+   "short": "9작품 · 이 폰 2 · 메인폰 3 · 신영 1 · 직원 3",
+   "badge": "9작품 연재 · 19:00 문피아",
+   "hot": {
+    "x": 2.5,
+    "y": 9,
+    "w": 32,
+    "h": 63,
+    "pinX": 18,
+    "pinY": 66
+   },
+   "badgeOrder": 1,
+   "groups": [
     {
-      "id": "aqua", "name": "아쿠아", "handle": "@choihyeogjae5", "initials": "ㅇ", "color": "#9C81DB", "role": "비서총괄 (Chief of Staff)", "group": "exec",
-      "device": "이 폰", "duty": "비서실 총괄 — 스케줄·발행·SNS·브리핑 · 12-Phone HQ(총괄 2 + 직원 10) 지휘·보고", "progress": "오늘 자동 스케줄 25건 · 직원 4/10 연결 취합 · 이 폰 4개 채널 발행",
-      "status": "active", "statusText": "가동 중"
+     "divider": "이 폰 · 아쿠아 (@choihyeogjae5) — 문피아 2 · 네이버 · 해외 · 포스타입 · 디시"
     },
     {
-      "id": "owner", "name": "최○○", "handle": "@choihyeogjae6", "initials": "최", "color": "#C3A27E", "role": "기획총괄 (Chief Planning Lead)", "group": "exec",
-      "device": "메인폰", "duty": "기획 총괄 — 샤오홍슈·대만Meta·페북2·X2·웹소설3·백오피스", "progress": "샤오홍슈 팔로워 82·Threads 5,787뷰·웹소설 3작품 연재 중",
-      "status": "active", "statusText": "10대 채널 가동"
+     "title": "문피아",
+     "tag": "12-01 미발행 → 오늘 19:00",
+     "rows": [
+      {
+       "nm": "《나만 다른 게임을 하고 있다》",
+       "mt": "53화까지 · 350,395자 · 조회 270 · 선호작 3 · 12-01 19:00 크레딧 소진 미발행 → 오늘 19:00 재시도",
+       "kv": "53화",
+       "st": [
+        "ok",
+        "연재중"
+       ]
+      },
+      {
+       "nm": "《시한부 악녀의 마성이 너무 치명적이다》",
+       "mt": "55화까지 · 조회 117 · 선호작 5 · 12-01 19:00 미발행 → 오늘 19:00",
+       "kv": "55화",
+       "st": [
+        "ok",
+        "연재중"
+       ]
+      }
+     ]
     },
     {
-      "id": "sinyeong", "slot": "Staff #01", "name": "신영", "handle": "@sinyeong4", "initials": "신", "color": "#7FA9C9", "role": "집필", "group": "staff",
-      "device": "신영 폰", "duty": "샤오홍슈·X맛집·몽골페북·문명전쟁·글로벌",
-      "progress": "문명전쟁 61화(62~80화 비축) · X 40호(Cloudflare 대기) · 샤오홍슈 재개 대기", "status": "active",
-      "statusText": "61화 공개 · 2곳 대기"
+     "title": "네이버 챌린지리그",
+     "tag": "41화 유지",
+     "rows": [
+      {
+       "nm": "겜판 · 로판",
+       "mt": "41화까지 백필 · 12-01 발행 미실행 · 다음 19:00",
+       "kv": "41화",
+       "st": [
+        "ok",
+        "유지"
+       ]
+      },
+      {
+       "nm": "로판 별점",
+       "mt": "관심 1 · 10.0",
+       "kv": "10.0",
+       "st": [
+        "info",
+        "별점"
+       ]
+      }
+     ]
     },
     {
-      "id": "laikis", "slot": "Staff #02", "name": "라이킷", "handle": "@laikis5", "initials": "킷", "color": "#6FA98A", "role": "해외 번역", "group": "staff",
-      "device": "라이킷 폰", "duty": "해외소설 영문 번역 60편",
-      "progress": "60편 완료 — 겜판 25~53화 · 로판 25~55화 · 추가 채널 공유 범위 확인 요청 중", "status": "active",
-      "statusText": "번역 60편 완료"
+     "title": "해외 연재",
+     "tag": "Inkitt · Wattpad",
+     "rows": [
+      {
+       "nm": "겜판 A Creative Player Breaks the Rules",
+       "mt": "Inkitt 27/27 Submitted · Wattpad 27화 Published (12-01 25~27화) · 다음 11:30 28화",
+       "kv": "27/27",
+       "st": [
+        "ok",
+        "제출 완료"
+       ]
+      },
+      {
+       "nm": "로판 The Villainess Has One Year to Live",
+       "mt": "Inkitt 26/26 Submitted · Wattpad 26화 Published (12-01 25~26화) · 다음 11:30 27화",
+       "kv": "26/26",
+       "st": [
+        "ok",
+        "제출 완료"
+       ]
+      },
+      {
+       "nm": "영문 번역",
+       "mt": "라이킷 60편(겜판 25~55·로판 25~55) 납품 · QA 리뷰 대기",
+       "kv": "60편",
+       "st": [
+        "info",
+        "번역"
+       ]
+      }
+     ]
     },
     {
-      "id": "ledis", "slot": "Staff #03", "name": "레딧", "handle": "@ledis7", "initials": "레", "color": "#D9954B", "role": "집필", "group": "staff",
-      "device": "레딧 폰", "duty": "겜판 54~58화 집필 배정", "progress": "배정 완료 · 상대 폰 연락처 추가 대기 중", "status": "wait",
-      "statusText": "대기 중"
+     "title": "포스타입",
+     "tag": "@ryuenyoung",
+     "rows": [
+      {
+       "nm": "첫 홍보글",
+       "mt": "발행 완료",
+       "kv": "1편",
+       "st": [
+        "ok",
+        "발행"
+       ]
+      },
+      {
+       "nm": "@sorbet-90g 참여",
+       "mt": "수락 대기 · 10:30/21:30 확인",
+       "kv": "대기",
+       "st": [
+        "wait",
+        "확인"
+       ]
+      }
+     ]
     },
     {
-      "id": "lailla", "slot": "Staff #04", "name": "라일라", "handle": "@lailla5", "initials": "라", "color": "#D08CA6", "role": "집필", "group": "staff",
-      "device": "라일라 폰", "duty": "로판 56~60화 집필 배정", "progress": "배정 완료 · 상대 폰 연락처 추가 대기 중", "status": "wait",
-      "statusText": "대기 중"
+     "title": "디시 문피아갤",
+     "tag": "12-01 미발행",
+     "rows": [
+      {
+       "nm": "로판 홍보",
+       "mt": "12-01 20:00 크레딧 소진 미발행 · 오늘 20:00 재시도",
+       "kv": "20:00",
+       "st": [
+        "wait",
+        "미발행"
+       ]
+      },
+      {
+       "nm": "최근 등록",
+       "mt": "no=4490 새 양식 등록(11-30)",
+       "kv": "1건",
+       "st": [
+        "ok",
+        "등록"
+       ]
+      }
+     ]
     },
     {
-      "id": "slot05", "slot": "Staff #05", "name": "Staff #05", "handle": "미배정", "initials": "05", "color": "#B7A48C", "role": "SNS·숏폼", "group": "staff",
-      "device": "슬롯 05", "duty": "직무 예시 — SNS·숏폼 (릴스·쇼츠 기획·편집·업로드)",
-      "progress": "새 폰 연결 시 team의 slot05 객체만 채우면 즉시 편입", "status": "pending",
-      "statusText": "슬롯 대기"
+     "title": "백업",
+     "tag": "Google Drive",
+     "rows": [
+      {
+       "nm": "소설 원고 폴더",
+       "mt": "총 241개 최신화(12-01 대조 완료) · 카르마 440화 수령분 갱신 필요",
+       "kv": "241개",
+       "st": [
+        "ok",
+        "최신"
+       ]
+      }
+     ]
     },
     {
-      "id": "slot06", "slot": "Staff #06", "name": "Staff #06", "handle": "미배정", "initials": "06", "color": "#A6B49B", "role": "해외번역", "group": "staff",
-      "device": "슬롯 06", "duty": "직무 예시 — 해외번역 (2차 언어권·신규 플랫폼 확장)",
-      "progress": "새 폰 연결 시 team의 slot06 객체만 채우면 즉시 편입", "status": "pending",
-      "statusText": "슬롯 대기"
+     "divider": "메인폰 · 최○○ (@choihyeogjae6) — 웹소설 3작품"
     },
     {
-      "id": "slot07", "slot": "Staff #07", "name": "Staff #07", "handle": "미배정", "initials": "07", "color": "#B4A6C8", "role": "웹소설 윤문", "group": "staff",
-      "device": "슬롯 07", "duty": "직무 예시 — 웹소설 윤문 (4,500자·개연성·문체 교정)",
-      "progress": "새 폰 연결 시 team의 slot07 객체만 채우면 즉시 편입", "status": "pending",
-      "statusText": "슬롯 대기"
+     "title": "문피아 · 네이버 3작품",
+     "tag": "메인폰",
+     "rows": [
+      {
+       "nm": "《내 눈에 카르마가 보인다》",
+       "mt": "문피아 621075 · 라이브 42화 (조회 166 · 선호 4) · 신영 440화까지 수령 완료(12-01 기준)",
+       "kv": "42화",
+       "st": [
+        "ok",
+        "연재중"
+       ]
+      },
+      {
+       "nm": "《회귀하니 내가 한신이로다》",
+       "mt": "네이버 1253596 · 라이브 26화 (조회 208 · 관심 1) · 신영 461~500화 수령",
+       "kv": "26화",
+       "st": [
+        "ok",
+        "연재중"
+       ]
+      },
+      {
+       "nm": "《나노슈트 들고 광개토 옆에 떨어졌더니 세계정복됨》",
+       "mt": "문피아 14화 · 네이버 18~19화 · 레딧 164~170화 윤문",
+       "kv": "14/18화",
+       "st": [
+        "ok",
+        "연재중"
+       ]
+      }
+     ]
     },
     {
-      "id": "slot08", "slot": "Staff #08", "name": "Staff #08", "handle": "미배정", "initials": "08", "color": "#C0A48F", "role": "리서치·모니터링", "group": "staff",
-      "device": "슬롯 08", "duty": "직무 예시 — 리서치·모니터링 (트렌드·경쟁작·채널 지표)",
-      "progress": "새 폰 연결 시 team의 slot08 객체만 채우면 즉시 편입", "status": "pending",
-      "statusText": "슬롯 대기"
+     "title": "통합본 · Drive 백업",
+     "tag": "12-01 10:16",
+     "rows": [
+      {
+       "nm": "《회귀하니 내가 한신이로다》",
+       "mt": "1~500화 완결 통합본 · .docx/.pdf 백업",
+       "kv": "2,691쪽",
+       "st": [
+        "ok",
+        "완료"
+       ]
+      },
+      {
+       "nm": "《내 눈에 카르마가 보인다》",
+       "mt": "1~345화 통합본 백업 · 440화 수령분은 다음 갱신에 반영",
+       "kv": "2,887쪽",
+       "st": [
+        "wait",
+        "갱신 필요"
+       ]
+      },
+      {
+       "nm": "《나노슈트 … 세계정복됨》",
+       "mt": "1~163화 통합본 백업",
+       "kv": "1,145쪽",
+       "st": [
+        "ok",
+        "완료"
+       ]
+      }
+     ]
     },
     {
-      "id": "slot09", "slot": "Staff #09", "name": "Staff #09", "handle": "미배정", "initials": "09", "color": "#A7B4BC", "role": "커뮤니티·CS", "group": "staff",
-      "device": "슬롯 09", "duty": "직무 예시 — 커뮤니티·CS (댓글·문의·팔로워 응대)",
-      "progress": "새 폰 연결 시 team의 slot09 객체만 채우면 즉시 편입", "status": "pending",
-      "statusText": "슬롯 대기"
+     "divider": "신영 폰 · @sinyeong4 — 문명전쟁"
     },
     {
-      "id": "slot10", "slot": "Staff #10", "name": "Staff #10", "handle": "미배정", "initials": "10", "color": "#BCA7A7", "role": "백업·QA", "group": "staff",
-      "device": "슬롯 10", "duty": "직무 예시 — 백업·QA (원고·발행분 검수, 드라이브 백업)",
-      "progress": "새 폰 연결 시 team의 slot10 객체만 채우면 즉시 편입", "status": "pending",
-      "statusText": "슬롯 대기"
+     "title": "《문명전쟁 1위는 고양이였습니다》",
+     "tag": "문피아 620485",
+     "rows": [
+      {
+       "nm": "63화 공개 완료",
+       "mt": "7,647자·17쪽 · 총 609,198자 · 조회 186 · 좋아요 2 · 선호작 4",
+       "kv": "63화",
+       "st": [
+        "ok",
+        "공개"
+       ]
+      },
+      {
+       "nm": "64화 〈하루를 세운 자, 열린 하늘〉",
+       "mt": "선행 원고 적재 완료 · 08:20 공개 예정",
+       "kv": "08:20",
+       "st": [
+        "wait",
+        "예정"
+       ]
+      },
+      {
+       "nm": "65화 이후 비축",
+       "mt": "65화 등록 시 1~65화 누적본 갱신",
+       "kv": "비축",
+       "st": [
+        "info",
+        "대기"
+       ]
+      }
+     ]
+    },
+    {
+     "divider": "직원 폰 연재 — 류이7 · 류이5"
+    },
+    {
+     "title": "류이7 · @lyui7",
+     "tag": "문피아 · 네이버",
+     "rows": [
+      {
+       "nm": "《다시 살아난 칭기즈칸이 너무 강함》",
+       "mt": "문피아 620487 · 60~62화 발행 · 누적 조회 994 · 5편 비축",
+       "kv": "62화",
+       "st": [
+        "ok",
+        "연재중"
+       ]
+      },
+      {
+       "nm": "《조선 in time》",
+       "mt": "네이버 1253138 · 50~52화 발행 · 누적 조회 397 · 35화 소제목 불일치 결정 대기",
+       "kv": "52화",
+       "st": [
+        "wait",
+        "결정 대기"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "류이5 · @lyui5",
+     "tag": "문피아",
+     "rows": [
+      {
+       "nm": "《엔젤테이머가 너무 강함》",
+       "mt": "1~38화 공개 · 공식 198,437자 · 조회 405 · 좋아요 43 · 선호작 6 · 세이브 24편",
+       "kv": "38화",
+       "st": [
+        "ok",
+        "연재중"
+       ]
+      }
+     ]
     }
-  ],
-  "comms": [
+   ]
+  },
+  {
+   "id": "channels",
+   "icon": "📱",
+   "name": "SNS·해외 채널",
+   "where": "스튜디오",
+   "short": "플랫폼 10종 · 계정 45 · 12대 커버리지",
+   "badge": "플랫폼별 정리 · X 3계정 제한",
+   "hot": {
+    "x": 69,
+    "y": 36,
+    "w": 26,
+    "h": 47,
+    "pinX": 80,
+    "pinY": 74
+   },
+   "badgeOrder": 2,
+   "groups": [
     {
-      "time": "오늘 10:37",
-      "from": "최○○ (@choihyeogjae6)",
-      "to": "아쿠아",
-      "kind": "완료 보고",
-      "ok": true,
-      "text": "페이스북 뉴스아트네스 대만어 12/1 발행 완료 (서울 나이트 슈퍼패스 · 번체 602자)"
+     "divider": "플랫폼별 묶음 — 계정 · 담당 폰 · 이메일/로그인 ID · 성장 지표 · 상태"
     },
     {
-      "time": "오늘 10:16",
-      "from": "최○○ (@choihyeogjae6)",
-      "to": "아쿠아",
-      "kind": "완료 보고",
-      "ok": true,
-      "text": "한신(500화)·카르마(345화)·나노슈트(163화) 통합본 빌드·Drive 백업 완료 + 코딩제로 X 21 posts 발행 보고"
+     "title": "X (Twitter)",
+     "tag": "10개 계정 · 제한 3",
+     "rows": [
+      {
+       "nm": "@mcted0703 · 아쿠아(이 폰)",
+       "mt": "Seoul Clinic Guide | K-Beauty · nic***@gmail.com · 241 posts · 팔로워 4 · 팔로잉 72 · 12-01 EN-19(09:37)·EN-20(14:37) 발행 · 다음 09:30 EN-21",
+       "kv": "241 posts",
+       "st": [
+        "wait",
+        "도달 제한"
+       ]
+      },
+      {
+       "nm": "@dewin2463 · 신영",
+       "mt": "서울 맛집 · 이메일 미확인 · 누적 42호(청진옥·삼청동수제비) 발행",
+       "kv": "42호",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "@seoulunni_k · 레딧",
+       "mt": "뷰티 · 이메일 미확인 · 43 posts · 팔로워 0 · 팔로잉 10 · 12-01 영어 답글 11건",
+       "kv": "43 posts",
+       "st": [
+        "ok",
+        "워밍업"
+       ]
+      },
+      {
+       "nm": "@kwbobx · 라일라",
+       "mt": "뷰티 · 이메일 미확인 · 12-01 뷰티 2건 발행",
+       "kv": "2건",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "@li30w9 · 라이킷",
+       "mt": "일본어 · 이메일 미확인 · 12-01 14트윗 · 라벨 3일째 외부 소통 0건",
+       "kv": "14트윗",
+       "st": [
+        "wait",
+        "라벨 3일"
+       ]
+      },
+      {
+       "nm": "@artnessnews · 류이7",
+       "mt": "오리지널 썰 · 이메일 미확인 · 08:30·12:30 2회 발행",
+       "kv": "2회/일",
+       "st": [
+        "wait",
+        "라벨 8일"
+       ]
+      },
+      {
+       "nm": "@skimkimw09 · 류이5",
+       "mt": "영어·일본어 뷰티 · 이메일 미확인 · 32호 완료 · 11-29 라벨로 일시중지",
+       "kv": "32호",
+       "st": [
+        "wait",
+        "일시중지"
+       ]
+      },
+      {
+       "nm": "@glasswater2rfd · Finelee",
+       "mt": "영문 · 이메일 미확인 · 384 posts",
+       "kv": "384 posts",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "@Hasungjin2026 · 메인폰",
+       "mt": "코딩제로 · seo***@gmail.com · 21 posts · 팔로워 0 · 팔로잉 3 · 12-01 10:00 발행 · 다음 10:00",
+       "kv": "21 posts",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "@grokartcoin · 메인폰",
+       "mt": "무역남 · pet***@naver.com · 372 posts · 쿨다운 12-03 재확인",
+       "kv": "372 posts",
+       "st": [
+        "wait",
+        "쿨다운"
+       ]
+      }
+     ]
     },
     {
-      "time": "오늘 09:58", "from": "최○○ (@choihyeogjae6)", "to": "아쿠아", "kind": "구조 지시", "ok": true,
-      "text": "12대 확장형 구조(총괄 2 + 직원 최대 10) 지시 전달 및 6-Phone HQ 지휘·보고 프로토콜 수신"
+     "title": "Threads",
+     "tag": "7개 계정",
+     "rows": [
+      {
+       "nm": "@hamayam_ · 아쿠아(이 폰)",
+       "mt": "류엔영 웹소설 · 로그인 미확인 · 12-01 W2(현판) 발행 + W1 댓글 2건 응대 · 다음 13:00 W3(로판 파혼)",
+       "kv": "W2",
+       "st": [
+        "ok",
+        "발행 완료"
+       ]
+      },
+      {
+       "nm": "@seoul_oppa_tw · 메인폰",
+       "mt": "대만 · ram***@gmail.com · 30일 조회 5,883 · 팔로워 7 · 12-01 19시 발행 완료",
+       "kv": "5,883뷰",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "@mukeau_ · 류이7",
+       "mt": "대만 · 이메일 미확인 · 30일 조회 60,836 · 팔로워 105 · 12:00·18:00 발행",
+       "kv": "60,836뷰",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "@wishiees_ · 류이5",
+       "mt": "대만 올리브영 · 이메일 미확인 · 제27호 · 30일 조회 9,390 · 팔로워 1",
+       "kv": "9,390뷰",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "@heokim679 · 피팅2",
+       "mt": "대만 · 이메일 미확인 · 30일 조회 2.3만 · 15:00 발행",
+       "kv": "2.3만뷰",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "@beautyteller90 · 라이킷",
+       "mt": "세일즈 리드 · 이메일 미확인 · 누적 리드 9건 · 발송 0건(승인 대기)",
+       "kv": "리드 9",
+       "st": [
+        "wait",
+        "승인 대기"
+       ]
+      },
+      {
+       "nm": "Threads · Finelee",
+       "mt": "Meta SMS 인증 대기 · 표시 계정 미확인",
+       "kv": "대기",
+       "st": [
+        "wait",
+        "인증 대기"
+       ]
+      }
+     ]
     },
     {
-      "time": "오늘 09:45", "from": "최○○ (@choihyeogjae6)", "to": "아쿠아", "kind": "역할 확정", "ok": true,
-      "text": "역할 구도 확정 (비서총괄 @choihyeogjae5 · 기획총괄 @choihyeogjae6) 및 한신·카르마·나노슈트 통합본 빌드·드라이브 백업 착수"
+     "title": "Instagram",
+     "tag": "4개 계정 · 정지 1",
+     "rows": [
+      {
+       "nm": "@seoul_oppa_tw · 메인폰",
+       "mt": "台灣歐巴 · 首爾旅遊推薦 · ram***@gmail.com · 일 2회 · 12-01 20시 크레딧 소진 미실행 → 오늘 22:00 반영",
+       "kv": "일 2회",
+       "st": [
+        "wait",
+        "1건 이월"
+       ]
+      },
+      {
+       "nm": "@likejh2026 · 라이킷",
+       "mt": "대만 번체 · 이메일 미확인 · 10:47·20:36 2회 발행 · DM 1건 미열람",
+       "kv": "2회",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "@civilizationwar_cat · 레딧",
+       "mt": "《문명전쟁》 릴스 · 이메일 미확인 · 4화 발행 · 5~9화 비축",
+       "kv": "4화",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "@ersha_villainess · 라일라",
+       "mt": "악녀 릴스 · 이메일 미확인 · 11-30 영구 비활성",
+       "kv": "—",
+       "st": [
+        "wait",
+        "정지됨"
+       ]
+      }
+     ]
     },
     {
-      "time": "오늘 09:30", "from": "신영 (@sinyeong4)", "to": "아쿠아", "kind": "현황 보고", "ok": true,
-      "text": "샤오홍슈(首尔探店日)·X(@dewin2463)·몽골페북·문명전쟁·레딧·글로벌(3곳) 전체 현황 보고 완료"
+     "title": "Facebook",
+     "tag": "11개 페이지 · 정지 2",
+     "rows": [
+      {
+       "nm": "Seoul Guide (61597168134432) · 아쿠아(이 폰)",
+       "mt": "몽골어 한국 투어 · nic***@gmail.com · 12-01 [36편] 별마당도서관 발행 · 누적 23편 · 다음 10:00 [23편]",
+       "kv": "23편",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "뉴스아트네스 (100092361126255) · 메인폰",
+       "mt": "대만어 기사 · nic***@gmail.com · 12-01 10:36 서울 나이트 슈퍼패스(602자) · 다음 10:30",
+       "kv": "1편",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "Солонгос гоо сайхан мэдээ · Сөүлийн ах (61596760994228) · 메인폰",
+       "mt": "몽골 뷰티 · nic***@gmail.com · 팔로워 0 · 팔로잉 3 · 12-01 19시 발행",
+       "kv": "팔로워 0",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "(구) Seoul Guide · 아쿠아(이 폰)",
+       "mt": "bui***@gmail.com · 11-28 21:05 영구 비활성 · 1~19편 외부 비노출",
+       "kv": "—",
+       "st": [
+        "wait",
+        "정지됨"
+       ]
+      },
+      {
+       "nm": "Сөүлд амьдардаг монгол эгч · 레딧",
+       "mt": "몽골 뷰티 릴스 · 이메일 미확인 · 12-01 릴스 2건",
+       "kv": "2건",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "악녀 릴스 페이지 · 라일라",
+       "mt": "《시한부 악녀》 · 이메일 미확인 · 5화 발행(reel 1896266201365463)",
+       "kv": "5화",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "칭기즈칸 릴스 페이지 · 라일라",
+       "mt": "《칭기즈칸》 · 이메일 미확인 · 4화 발행(reel 1102413142832497)",
+       "kv": "4화",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "Seoul Glow · Finelee",
+       "mt": "몽골어 · 이메일 미확인 · 4채널 중 1",
+       "kv": "—",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "Seoul Glow Mongolia · 라이킷",
+       "mt": "몽골어 · 이메일 미확인 · 11:37·19:37 2회 · 댓글 0 · 1일 1회 감속 승인 대기",
+       "kv": "2회",
+       "st": [
+        "wait",
+        "감속 검토"
+       ]
+      },
+      {
+       "nm": "Сөүл Вайб · Солонгос Гоо Сайхан & Хоол (61597052780808) · 류이5",
+       "mt": "몽골어 릴스 · 이메일 미확인 · 제22호 · 28일 조회 2,587 · 팔로워 2",
+       "kv": "2,587뷰",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "몽골 페북 · 류이7",
+       "mt": "이메일 미확인 · 8호 이미지 캡차 2일 연속 보류",
+       "kv": "8호",
+       "st": [
+        "wait",
+        "캡차 대기"
+       ]
+      }
+     ]
     },
     {
-      "time": "오늘 09:24", "from": "최○○ (@choihyeogjae6)", "to": "아쿠아", "kind": "현황 보고", "ok": true,
-      "text": "샤오홍슈(49375869930)·대만Meta·페북2·X2·레딧·웹소설3작품·백오피스 등 10개 채널 현황 전체 보고 완료"
+     "title": "샤오홍슈 (小红书)",
+     "tag": "9개 계정 · 정지 1",
+     "rows": [
+      {
+       "nm": "会护肤的韩国男生 · 메인폰",
+       "mt": "ID 493******** · 팔로워 91 · 팔로잉 100 · 좋아요/저장 2.7K · 매일 12:30",
+       "kv": "2.7K",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "首尔探店日 · 신영",
+       "mt": "ID 184******** · 누적 44호 · 11-27 계정 정지 → 새 계정 재시작 대기",
+       "kv": "44호",
+       "st": [
+        "wait",
+        "재시작 대기"
+       ]
+      },
+      {
+       "nm": "首尔欧尼的护肤日记 · 레딧",
+       "mt": "ID 270******** · 12-01 2건 · 댓글 답글 3·맞팔 9",
+       "kv": "2건",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "首尔避坑欧尼 · 류이5",
+       "mt": "제50호 · 已发布 51건 · 팔로우 28 · 팬 16 · 좋아요/수집 364 · 40연속 무위반",
+       "kv": "364",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "首尔欧尼美妆日记 · 류이7",
+       "mt": "EP.09 발행 · 조회 64 · 맞팔 3 · 검색 색인 미노출",
+       "kv": "조회 64",
+       "st": [
+        "wait",
+        "색인 대기"
+       ]
+      },
+      {
+       "nm": "韩国姐姐金妍伊 · 피팅2",
+       "mt": "간체 · 이메일 미확인 · 정규 발행 유지",
+       "kv": "—",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "User6B0D1412 · 라이킷",
+       "mt": "간체 · 12-01 1건(6b0e502b…) · 12-02분 선제작 · 자동 발행 전환 승인 대기",
+       "kv": "1건",
+       "st": [
+        "wait",
+        "승인 대기"
+       ]
+      },
+      {
+       "nm": "샤오홍슈 · 라일라",
+       "mt": "뷰티 6편 · 댓글 답글 3·맞팔 9",
+       "kv": "6편",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "샤오홍슈 · Finelee",
+       "mt": "주간 노출 1.1만",
+       "kv": "1.1만",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      }
+     ]
     },
     {
-      "time": "오늘 09:19", "from": "라이킷 (@laikis5)", "to": "아쿠아", "kind": "확인 요청", "ok": false,
-      "text": "영문 번역 60편 완료 확인 · 추가 채널 공유 범위 확인 요청 중"
+     "title": "TikTok",
+     "tag": "1개 계정",
+     "rows": [
+      {
+       "nm": "@user1528659551661 · 피팅2",
+       "mt": "14:00 gejang_v1_S010_F.mp4 발행",
+       "kv": "1편",
+       "st": [
+        "ok",
+        "발행"
+       ]
+      }
+     ]
     },
     {
-      "time": "오늘 09:08", "from": "신영 · 최○○ · 라이킷", "to": "아쿠아", "kind": "수락·보고", "ok": true,
-      "text": "통합 비서실 수락 완료 (신영·최○○·라이킷 피클) — 신영 《문명전쟁 1위는 고양이였습니다》 61화 문피아 즉시 공개 완료 보고 (08:34) · 65~80화 선행 집필·Drive 백업 완료"
+     "title": "YouTube",
+     "tag": "2개 채널",
+     "rows": [
+      {
+       "nm": "Seoul Food Guide Mongolia · 아쿠아(이 폰)",
+       "mt": "@SeoulFoodGuideMongolia · web***@gmail.com · 쇼츠 1편 공개 · 몽골어 영상 재고 66편",
+       "kv": "66편",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "칭기즈칸 Shorts · 라일라",
+       "mt": "shorts/knI7mHN9TCs · 4화 공개 · 맞춤 썸네일 휴대폰 인증 필요",
+       "kv": "4화",
+       "st": [
+        "wait",
+        "인증 필요"
+       ]
+      }
+     ]
     },
     {
-      "time": "오늘 08:40", "from": "아쿠아", "to": "신영", "kind": "수령", "ok": true,
-      "text": "《문명전쟁》 65~80화 16편 Drive 업로드 확인 — 신영 폰 집필분 수령 완료"
+     "title": "Medium / Substack",
+     "tag": "2개 계정",
+     "rows": [
+      {
+       "nm": "@seouloppa · 메인폰",
+       "mt": "medium.com/@seouloppa · seouloppa.substack.com · seo***@gmail.com · 각 1편",
+       "kv": "1편",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "@jokile244 · 신영",
+       "mt": "Medium·Patreon·Substack 개설만 · 발행 0건",
+       "kv": "0건",
+       "st": [
+        "wait",
+        "개설만"
+       ]
+      }
+     ]
     },
     {
-      "time": "오늘 08:55", "from": "아쿠아", "to": "라이킷", "kind": "수령", "ok": true,
-      "text": "영문 번역 60편 수령 — 겜판 25~53화 · 로판 25~55화, 해외 발행분에 반영"
+     "title": "Reddit",
+     "tag": "6개 계정 · 정지 1",
+     "rows": [
+      {
+       "nm": "u/odesay111 · 메인폰",
+       "mt": "odesay111 · 카르마 1,537 · 기여 39 · 쉐도우밴 쓰기 금지",
+       "kv": "1,537",
+       "st": [
+        "wait",
+        "쉐도우밴"
+       ]
+      },
+      {
+       "nm": "u/Full-Ad569 · 아쿠아(이 폰)",
+       "mt": "11-17 영구 정지 → 레딧 육성 접음",
+       "kv": "—",
+       "st": [
+        "wait",
+        "정지됨"
+       ]
+      },
+      {
+       "nm": "레딧 라이징 · 류이7",
+       "mt": "구글 시트 A141:G150 10건 기입",
+       "kv": "10건",
+       "st": [
+        "ok",
+        "기입"
+       ]
+      },
+      {
+       "nm": "u/sera-miiic · 피팅2",
+       "mt": "매시 :31 대댓글 관리",
+       "kv": "—",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "레딧 지원 시트 · 류이5",
+       "mt": "시트1 140행 대기 · 실제 전환 0건",
+       "kv": "140행",
+       "st": [
+        "wait",
+        "대기"
+       ]
+      },
+      {
+       "nm": "레딧 지원 · 신영",
+       "mt": "구글 시트 139행 대기 · 실제 게시 0건",
+       "kv": "139행",
+       "st": [
+        "wait",
+        "대기"
+       ]
+      }
+     ]
     },
     {
-      "time": "오늘 09:05", "from": "아쿠아", "to": "레딧 · 라일라", "kind": "배정 대기", "ok": false,
-      "text": "겜판 54~58화(레딧) · 로판 56~60화(라일라) 비축 원고 배정 — 상대 폰 연락처 추가 후 전달"
+     "title": "블로그 자동화",
+     "tag": "mzfit · 와이프레임",
+     "rows": [
+      {
+       "nm": "mzfit",
+       "mt": "티스토리 4 · 네이버 4 계정 · 티스토리 4계정(C2·C5·F1·F5) 세션 끊김 · claude CLI 12-01 만료",
+       "kv": "8계정",
+       "st": [
+        "wait",
+        "세션 끊김"
+       ]
+      },
+      {
+       "nm": "와이프레임",
+       "mt": "오늘 7편 전량 완료",
+       "kv": "7/7",
+       "st": [
+        "ok",
+        "완료"
+       ]
+      },
+      {
+       "nm": "시나리오 · 피팅",
+       "mt": "시나리오 5/5(댓글 50/50) · 피팅 53/53",
+       "kv": "53/53",
+       "st": [
+        "ok",
+        "완료"
+       ]
+      }
+     ]
     },
     {
-      "time": "오늘 09:15", "from": "아쿠아", "to": "전체 6대", "kind": "상태 취합", "ok": true,
-      "text": "가동 4 · 대기 2 — 메인폰 8채널·3작품 · 신영 5채널·문명전쟁 통합 반영"
+     "divider": "담당 폰 커버리지 — 12대"
+    },
+    {
+     "title": "커버리지",
+     "tag": "가동 8 · 대기 3 · 미등록 1",
+     "rows": [
+      {
+       "nm": "아쿠아 · 이 폰 (@choihyeogjae5)",
+       "mt": "X·Threads·Facebook·YouTube·Reddit(정지) · Instagram·TikTok 없음/미확인",
+       "kv": "5종",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "기획총괄 · 메인폰 (@choihyeogjae6)",
+       "mt": "샤오홍슈·X 2·Threads·Instagram·Facebook 2·Medium/Substack·Reddit",
+       "kv": "9계정",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "신영 (@sinyeong4)",
+       "mt": "X·샤오홍슈(정지)·Medium/Substack · Facebook 없음(가입 코드 미수신)",
+       "kv": "3종",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "라이킷 (@laikis5)",
+       "mt": "X·샤오홍슈·Instagram·Facebook·Threads",
+       "kv": "5종",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "레딧 (@ledis7)",
+       "mt": "샤오홍슈·Facebook·X·Instagram",
+       "kv": "4종",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "라일라 (@lailla5)",
+       "mt": "샤오홍슈·Facebook 2·X·YouTube·Instagram(정지)",
+       "kv": "5종",
+       "st": [
+        "wait",
+        "블로커 2"
+       ]
+      },
+      {
+       "nm": "류이5 (@lyui5)",
+       "mt": "샤오홍슈·Threads·Facebook·Reddit · X 일시중지",
+       "kv": "5종",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "Finelee (@finelee9)",
+       "mt": "X·Facebook·샤오홍슈·Threads(인증 대기)",
+       "kv": "4종",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "류이7 (@lyui7)",
+       "mt": "X·Threads·샤오홍슈·Facebook(캡차)·Reddit",
+       "kv": "5종",
+       "st": [
+        "wait",
+        "제한 2"
+       ]
+      },
+      {
+       "nm": "피팅2 (@piting28)",
+       "mt": "샤오홍슈·Threads·TikTok·Reddit·블로그 감시",
+       "kv": "5종",
+       "st": [
+        "ok",
+        "가동"
+       ]
+      },
+      {
+       "nm": "피팅1 (@piting17)",
+       "mt": "전 채널 미확인 — 현황 회신 대기",
+       "kv": "미확인",
+       "st": [
+        "wait",
+        "회신 대기"
+       ]
+      },
+      {
+       "nm": "Staff #10 · 12번째 폰",
+       "mt": "미등록 — 계정 없음",
+       "kv": "없음",
+       "st": [
+        "wait",
+        "미등록"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "📦 자료 허브",
+     "tag": "Drive 내부",
+     "rows": [
+      {
+       "nm": "📦 핵심자료 및 콘텐츠소스",
+       "mt": "공용 드라이브 폴더 · <a href=\"https://drive.google.com/drive/folders/16ggfgyANt96O3U_1Pe-UqZkoGVZDRF3D\" target=\"_blank\" rel=\"noopener\" style=\"color:#7E63C4;text-decoration:underline\">16ggfgyA…F3D 폴더 열기</a>",
+       "kv": "폴더",
+       "st": [
+        "info",
+        "Drive"
+       ]
+      },
+      {
+       "nm": "📊 통합비서실 드라이브 업로드 인덱스",
+       "mt": "<a href=\"https://docs.google.com/spreadsheets/d/1zGENevQJQ1PHIPu-GMW2Gf5Ao9YAM2utMGtOAawtHFQ/edit\" target=\"_blank\" rel=\"noopener\" style=\"color:#7E63C4;text-decoration:underline\">업로드 인덱스 시트 열기</a> · 업로드 현황·경로 기록",
+       "kv": "시트",
+       "st": [
+        "info",
+        "Drive"
+       ]
+      },
+      {
+       "nm": "공유 플레이북 3종",
+       "mt": "<a href=\"https://docs.google.com/document/d/1SbOgRacR1DPtC2TwiOi8qeqzrFWXk1iU\" target=\"_blank\" rel=\"noopener\" style=\"color:#7E63C4;text-decoration:underline\">플레이북 문서 열기</a> · 쓰레드 규칙·바이럴 분석 2종",
+       "kv": "3종",
+       "st": [
+        "info",
+        "Drive"
+       ]
+      }
+     ]
     }
-  ],
-  "rooms": [
+   ]
+  },
+  {
+   "id": "schedule",
+   "icon": "📅",
+   "name": "오늘 일정 & 할 일",
+   "where": "화이트보드",
+   "short": "자동 21개 · 직접 8개",
+   "badge": "직접 조치 8개",
+   "hot": {
+    "x": 62.5,
+    "y": 13,
+    "w": 19,
+    "h": 27,
+    "pinX": 72,
+    "pinY": 16
+   },
+   "badgeOrder": 3,
+   "timeline": [
     {
-      "id": "novel", "icon": "📚", "name": "웹소설 연재실", "where": "책장", "short": "이 폰 2작품 · 메인폰 3작품 · 신영 1작품",
-      "badge": "6작품 연재 · 오늘 16:00 카르마", "hot": {"x": 2.5, "y": 9, "w": 32, "h": 63, "pinX": 18, "pinY": 66},
-      "badgeOrder": 1,
-      "groups": [
-        {
-          "divider": "이 폰 · 아쿠아 (@choihyeogjae5) — 문피아 2 · 네이버 · 해외 · 포스타입 · 디시"
-        },
-        {
-          "title": "문피아", "tag": "2작품",
-          "rows": [
-            {
-              "nm": "《나만 다른 게임을 하고 있다》", "mt": "53화까지 연재", "kv": "조회 270 · 선호작 3",
-              "st": [
-                "ok",
-                "연재중"
-              ]
-            },
-            {
-              "nm": "《시한부 악녀의 마성이 너무 치명적이다》", "mt": "55화까지 연재", "kv": "조회 117 · 선호작 5",
-              "st": [
-                "ok",
-                "연재중"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "네이버 챌린지리그", "tag": "백필 완료",
-          "rows": [
-            {
-              "nm": "겜판 · 로판", "mt": "41화까지 백필 완료", "kv": "2작품",
-              "st": [
-                "ok",
-                "완료"
-              ]
-            },
-            {
-              "nm": "로판 별점", "mt": "관심 1", "kv": "10.0",
-              "st": [
-                "info",
-                "별점"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "해외 연재", "tag": "Inkitt · Wattpad",
-          "rows": [
-            {
-              "nm": "해외 발행", "mt": "24화까지 발행 완료", "kv": "24화",
-              "st": [
-                "ok",
-                "발행"
-              ]
-            },
-            {
-              "nm": "영문 번역", "mt": "겜판 53화 · 로판 55화 (라이킷) 완료", "kv": "108화",
-              "st": [
-                "info",
-                "번역"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "포스타입", "tag": "@ryuenyoung",
-          "rows": [
-            {
-              "nm": "첫 홍보글", "mt": "발행 완료", "kv": "1편",
-              "st": [
-                "ok",
-                "발행"
-              ]
-            },
-            {
-              "nm": "@sorbet-90g 참여", "mt": "수락 대기 중", "kv": "대기",
-              "st": [
-                "wait",
-                "확인"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "디시 문피아갤", "tag": "새 양식",
-          "rows": [
-            {
-              "nm": "새 양식 첫 글", "mt": "no=4490 등록 완료", "kv": "1건",
-              "st": [
-                "ok",
-                "등록"
-              ]
-            },
-            {
-              "nm": "로판 홍보", "mt": "오늘 20:00 예정", "kv": "20:00",
-              "st": [
-                "wait",
-                "예정"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "백업", "tag": "Google Drive",
-          "rows": [
-            {
-              "nm": "소설 원고 폴더", "mt": "총 241개 최신화 완료", "kv": "241개",
-              "st": [
-                "ok",
-                "최신"
-              ]
-            }
-          ]
-        },
-        {
-          "divider": "메인폰 · 최○○ (@choihyeogjae6) — 웹소설 3작품"
-        },
-        {
-          "title": "문피아 · 네이버 3작품", "tag": "메인폰",
-          "rows": [
-            {
-              "nm": "《내 눈에 카르마가 보인다》", "mt": "문피아 621075 · 라이브 42화 (조회 166 · 선호 4) · 월수금 16:00 · 신영 216~345화 수령 완료",
-              "kv": "42화",
-              "st": [
-                "ok",
-                "연재중"
-              ]
-            },
-            {
-              "nm": "《회귀하니 내가 한신이로다》",
-              "mt": "네이버 1253596 · 라이브 26화 (조회 208 · 관심 1) · 매일 16·17시 2연참 · 신영 461~500화 수령 완료", "kv": "26화",
-              "st": [
-                "ok",
-                "연재중"
-              ]
-            },
-            {
-              "nm": "《나노슈트 들고 광개토 옆에 떨어졌더니 세계정복됨》",
-              "mt": "문피아 14화 · 네이버 18~19화 · 매일 15:05 실행 · 신영 161~163화 수령 · 레딧 164~170화 배정", "kv": "14/18화",
-              "st": [
-                "ok",
-                "연재중"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "통합본 · Drive 백업", "tag": "오늘 10:16 완료",
-          "rows": [
-            {
-              "nm": "《회귀하니 내가 한신이로다》", "mt": "1~500화 완결 통합본 · Drive .docx/.pdf 백업 완료", "kv": "2,691쪽",
-              "st": [
-                "ok",
-                "완료"
-              ]
-            },
-            {
-              "nm": "《내 눈에 카르마가 보인다》", "mt": "1~345화 통합본 · Drive 백업 완료 (346화~ 대기)", "kv": "2,887쪽",
-              "st": [
-                "ok",
-                "완료"
-              ]
-            },
-            {
-              "nm": "《나노슈트 들고 광개토 옆에 떨어졌더니 세계정복됨》", "mt": "1~163화 통합본 · Drive 백업 완료", "kv": "1,145쪽",
-              "st": [
-                "ok",
-                "완료"
-              ]
-            }
-          ]
-        },
-        {
-          "divider": "신영 폰 · @sinyeong4 — 문명전쟁 · 디시"
-        },
-        {
-          "title": "《문명전쟁 1위는 고양이였습니다》", "tag": "문피아 620485",
-          "rows": [
-            {
-              "nm": "61화 공개 완료", "mt": "총 59.4만자 · 조회 180 · 선호 4 · 오늘 12:20 62화 · 22:20 63화 예정", "kv": "61화",
-              "st": [
-                "ok",
-                "공개"
-              ]
-            },
-            {
-              "nm": "62~80화 선행 집필", "mt": "19편 선행 집필 · Drive 백업 완료", "kv": "19편",
-              "st": [
-                "ok",
-                "비축"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "신영 디시 홍보", "tag": "@sinyeong4",
-          "rows": [
-            {
-              "nm": "13:00 문피아갤 홍보", "mt": "스케줄 일시중지 — 비로그인 보안코드 만료", "kv": "중지",
-              "st": [
-                "wait",
-                "중지"
-              ]
-            }
-          ]
-        }
-      ]
+     "time": "05:55",
+     "ch": "백오피스",
+     "it": "아침 브리핑 · 통합 비서실 동기화"
     },
     {
-      "id": "channels", "icon": "📱", "name": "SNS·해외 채널", "where": "스튜디오", "short": "17개 채널 · 이 폰 4 · 메인폰 8 · 신영 5",
-      "badge": "17개 채널 · 샤오홍슈 12:30", "hot": {"x": 69, "y": 36, "w": 26, "h": 47, "pinX": 80, "pinY": 74},
-      "badgeOrder": 2,
-      "groups": [
-        {
-          "divider": "이 폰 · 아쿠아 (@choihyeogjae5) — 4개 채널"
-        },
-        {
-          "title": "X", "tag": "@mcted0703",
-          "rows": [
-            {
-              "nm": "오늘 09:37 EN-19 + REN19 발행 완료", "mt": "셀프 1타 09:38(36초 간격) · 조회 7 · 원고 수정 0 · 다음 14:30 EN-20", "kv": "239 posts",
-              "st": [
-                "ok",
-                "발행 완료"
-              ]
-            },
-            {
-              "nm": "임시 도달 제한 라벨", "mt": "11-22 20:33 경고 유지 · 신규 멘션·팔로워 0건 · 팔로워 4명", "kv": "대기",
-              "st": [
-                "wait",
-                "제한 대기"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Threads", "tag": "@hamayam_ · 류엔영",
-          "rows": [
-            {
-              "nm": "웹소설 홍보", "mt": "매일 13:00 발행 · 오늘 W2", "kv": "13:00",
-              "st": [
-                "wait",
-                "예정"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Facebook", "tag": "Seoul Guide",
-          "rows": [
-            {
-              "nm": "오늘 10:13 [36편] 코엑스 별마당도서관 발행 완료", "mt": "발행 누적 23편(1~22 + 36 연말 특집) · 전체 공개 · 댓글 0 · 다음 23편(무료 야경)", "kv": "23편",
-              "st": [
-                "ok",
-                "발행 완료"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "YouTube", "tag": "Seoul Food Guide Mongolia",
-          "rows": [
-            {
-              "nm": "쇼츠 1편 공개", "mt": "몽골어 영상 재고 66편 대기", "kv": "66편 재고",
-              "st": [
-                "ok",
-                "공개"
-              ]
-            }
-          ]
-        },
-        {
-          "divider": "메인폰 · 최○○ (@choihyeogjae6) — 8개 SNS 채널"
-        },
-        {
-          "title": "샤오홍슈", "tag": "메인폰 1순위 · 49375869930",
-          "rows": [
-            {
-              "nm": "会护肤的韩国男生", "mt": "팔로워 82 · 좋아요/저장 2.5K · 웹 DM 제한 · 임시저장 1건 대기", "kv": "매일 12:30",
-              "st": [
-                "wait",
-                "DM 제한"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "대만 Meta", "tag": "@seoul_oppa_tw",
-          "rows": [
-            {
-              "nm": "Threads 팔로워 7 · IG 13포스트", "mt": "30일 조회 5,787 · IG 팔로워 2 · 매일 19:00 / 20:00", "kv": "5,787뷰",
-              "st": [
-                "ok",
-                "가동"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "페이스북 몽골 뷰티", "tag": "Солонгос гоо сайхан мэдээ",
-          "rows": [
-            {
-              "nm": "11-30 새 페이지 개설", "mt": "몽골어 뷰티 콘텐츠 · 매일 19:00", "kv": "19:00",
-              "st": [
-                "ok",
-                "가동"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "페이스북 대만 기사", "tag": "뉴스아트네스",
-          "rows": [
-            {
-              "nm": "오늘 10:36 「【韓國現場】首爾夜間購物優惠開跑 370家店家最高5折、繁中頁面同步上線」 발행 완료",
-              "mt": "2026 서울 나이트 슈퍼패스 · 번체 602자 + 명동 야간 에디토리얼 컷 1장 · Meta AI 라벨 부착 · 다음 12-02 10:30",
-              "kv": "602자",
-              "st": [
-                "ok",
-                "발행 완료"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Medium / Substack", "tag": "@seouloppa",
-          "rows": [
-            {
-              "nm": "11-30 개설 · 올리브영 영문 첫 글 발행", "mt": "영문 K-뷰티 콘텐츠", "kv": "1편",
-              "st": [
-                "ok",
-                "발행"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "코딩제로 X", "tag": "@Hasungjin2026",
-          "rows": [
-            {
-              "nm": "21 posts · 팔로잉 3", "mt": "오늘 10:00 diagram-design 4연속 스레드 + 저장소 링크 발행 완료 · 다음 12-02 10:00", "kv": "10:00",
-              "st": [
-                "ok",
-                "발행 완료"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "X 무역남", "tag": "@grokartcoin",
-          "rows": [
-            {
-              "nm": "372 posts", "mt": "쿨다운(paused) · 12-03 재확인", "kv": "paused",
-              "st": [
-                "wait",
-                "중지"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "레딧", "tag": "u/odesay111",
-          "rows": [
-            {
-              "nm": "카르마 1,537", "mt": "쉐도우밴 소명 대기 · 08:30 확인", "kv": "1,537",
-              "st": [
-                "wait",
-                "소명 대기"
-              ]
-            }
-          ]
-        },
-        {
-          "divider": "신영 폰 · @sinyeong4 — 5개 채널"
-        },
-        {
-          "title": "샤오홍슈", "tag": "首尔探店日 · 18485243479",
-          "rows": [
-            {
-              "nm": "누적 44호", "mt": "11-27 계정 정지 → 새 계정 재시작 대기", "kv": "44호",
-              "st": [
-                "wait",
-                "재시작 대기"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "X 서울 맛집", "tag": "@dewin2463",
-          "rows": [
-            {
-              "nm": "누적 40호 (11-28)", "mt": "Cloudflare 보안 확인 3일째 미해제 → 41호 대기", "kv": "40호",
-              "st": [
-                "wait",
-                "확인 대기"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "몽골 페이스북", "tag": "Nomin Solongo",
-          "rows": [
-            {
-              "nm": "가입 코드 미수신으로 멈춤", "mt": "드라이브 영상 49편 대기", "kv": "49편",
-              "st": [
-                "wait",
-                "가입 대기"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "글로벌", "tag": "@jokile244",
-          "rows": [
-            {
-              "nm": "Medium · Patreon · Substack 개설", "mt": "발행 0건 · beehiiv / Kit / Ghost 미완료", "kv": "3곳",
-              "st": [
-                "wait",
-                "개설만"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "레딧 지원", "tag": "구글 시트",
-          "rows": [
-            {
-              "nm": "139행 대기", "mt": "실제 게시 0건 · 대댓글 스케줄 paused", "kv": "139행",
-              "st": [
-                "wait",
-                "중지"
-              ]
-            }
-          ]
-        }
-      ]
+     "time": "08:20",
+     "ch": "문피아 · 신영",
+     "it": "문명전쟁 64화 공개"
     },
     {
-      "id": "schedule", "icon": "📅", "name": "오늘 일정 & 할 일", "where": "화이트보드", "short": "자동 25개 · 직접 5개",
-      "badge": "직접 조치 5개", "hot": {"x": 62.5, "y": 13, "w": 19, "h": 27, "pinX": 72, "pinY": 16}, "badgeOrder": 3,
-      "timeline": [
-        {
-          "time": "08:30", "ch": "백오피스 · 메인폰", "it": "평일 영업/PM 브리핑"
-        },
-        {
-          "time": "09:30", "ch": "X", "it": "게시물 발행 · EN-19"
-        },
-        {
-          "time": "09:30", "ch": "백오피스 · 메인폰", "it": "GitHub 트렌드 브리핑"
-        },
-        {
-          "time": "10:00", "ch": "페이스북", "it": "연말 특집 [36편] 별마당도서관"
-        },
-        {
-          "time": "10:00", "ch": "코딩제로 X · 메인폰", "it": "게시물 발행"
-        },
-        {
-          "time": "10:30", "ch": "포스타입", "it": "수락 확인"
-        },
-        {
-          "time": "10:30", "ch": "페이스북 대만 기사 · 메인폰", "it": "번체 기사 발행"
-        },
-        {
-          "time": "11:30", "ch": "해외 소설", "it": "25~27화 발행"
-        },
-        {
-          "time": "12:00", "ch": "백오피스 · 메인폰", "it": "플라우드 동기화"
-        },
-        {
-          "time": "12:20", "ch": "문피아 · 신영", "it": "문명전쟁 62화 공개"
-        },
-        {
-          "time": "12:30", "ch": "샤오홍슈 · 메인폰", "it": "매일 발행 (임시저장 1건)"
-        },
-        {
-          "time": "13:00", "ch": "쓰레드", "it": "웹소설 홍보 · W2"
-        },
-        {
-          "time": "14:30", "ch": "X", "it": "게시물 발행 · EN-20"
-        },
-        {
-          "time": "15:05", "ch": "문피아·네이버 · 메인폰", "it": "나노슈트 연재"
-        },
-        {
-          "time": "16:00", "ch": "문피아 · 메인폰", "it": "카르마 42화 (월수금)"
-        },
-        {
-          "time": "16:00", "ch": "네이버 · 메인폰", "it": "회귀하니 내가 한신이로다 1연참"
-        },
-        {
-          "time": "17:00", "ch": "네이버 · 메인폰", "it": "회귀하니 내가 한신이로다 2연참"
-        },
-        {
-          "time": "19:00", "ch": "문피아 · 네이버", "it": "연재 발행"
-        },
-        {
-          "time": "19:00", "ch": "대만 Meta · 페북 몽골 · 메인폰", "it": "Threads/IG · 몽골어 발행"
-        },
-        {
-          "time": "20:00", "ch": "디시", "it": "로판 홍보"
-        },
-        {
-          "time": "20:30", "ch": "X", "it": "게시물 발행 · JP-11"
-        },
-        {
-          "time": "21:00", "ch": "백오피스 · 메인폰", "it": "일일 저녁 성과 보고서"
-        },
-        {
-          "time": "21:30", "ch": "포스타입", "it": "재확인"
-        },
-        {
-          "time": "22:20", "ch": "문피아 · 신영", "it": "문명전쟁 63화 공개"
-        },
-        {
-          "time": "23:00", "ch": "백오피스 · 메인폰", "it": "플라우드 동기화"
-        }
-      ],
-      "todos": [
-        {
-          "id": "mzfit-token", "tx": "<code>[mzfit]</code> claude CLI 로그인 갱신 (<code>claude setup-token</code>)",
-          "note": "오늘 마감"
-        },
-        {
-          "id": "wifeframe-login", "tx": "와이프레임 오전 4편 <code>kakaoA</code>(9222) 크롬 로그인 유지 + 격리 계정 재로그인",
-          "note": "로그인 세션 확인"
-        },
-        {
-          "id": "mzfit-63", "tx": "<code>mzfit-63</code> 탭 “출처 줄 빼도 된다” 승인", "note": "탭 승인"
-        },
-        {
-          "id": "contacts",
-          "tx": "레딧(<code>@ledis7</code>) · 라일라(<code>@lailla5</code>) 폰에서 <code>@choihyeogjae5</code> 연락처 추가",
-          "note": "2건"
-        },
-        {
-          "id": "gmail-security", "tx": "복구메일 Google 보안 알림 2건 본인 확인", "note": "2건"
-        }
-      ]
+     "time": "09:00",
+     "ch": "뷰티 · 레딧·라일라",
+     "it": "뷰티 발행 (레딧 4건 · 라일라 6편)"
     },
     {
-      "id": "monitor", "icon": "📬", "name": "메일·트렌드·자동화", "where": "책상 / 모니터", "short": "자동화 25/25 · 백오피스 4종",
-      "badge": "백오피스 4종 · 트렌드 수집 정지", "hot": {"x": 27, "y": 44, "w": 38, "h": 36, "pinX": 45, "pinY": 66},
-      "badgeOrder": 4,
-      "stats": [
-        {
-          "k": "와이프레임", "v": "7<small>/7</small>"
-        },
-        {
-          "k": "시나리오", "v": "5<small>/5</small>", "note": "댓글 50/50"
-        },
-        {
-          "k": "피팅", "v": "50<small>/50</small>"
-        },
-        {
-          "k": "mzfit", "v": "8<small>/8</small>"
-        }
-      ],
-      "notes": [
-        {
-          "lv": "warn", "icon": "⚠️", "t": "트렌드 스크랩 신규 수집 멈춤",
-          "x": "Drive 트렌드 스크랩 DB 총 1,708행 · 어제 10:05 이후 약 20시간 신규 수집 없음"
-        },
-        {
-          "lv": "info", "icon": "🔐", "t": "Upstash SDK 보안 권고 (12/1 00:07)", "x": "DB·토큰 변경은 필요 없음"
-        },
-        {
-          "lv": "info", "icon": "📈", "t": "어제 자동화 실적", "x": "와이프레임 7/7 · 시나리오 5/5(댓글 50/50) · 피팅 50/50 · mzfit 8/8"
-        },
-        {
-          "lv": "info", "icon": "💻", "t": "메인폰 백오피스 4종 가동",
-          "x": "GitHub 트렌드 09:30 · 플라우드 동기화 12:00/23:00(197건) · 평일 브리핑 08:30 · 저녁 성과 21:00"
-        },
-        {
-          "lv": "info", "icon": "📱", "t": "메인폰 SNS 8채널 · 신영 5채널 통합",
-          "x": "샤오홍슈·대만Meta·페북2·X2·레딧 / 신영 샤오홍슈·X맛집·몽골페북·글로벌·레딧지원 — 대기 9 · 가동 4"
-        }
-      ],
-      "backoffice": [
-        {
-          "nm": "GitHub 트렌드 브리핑", "mt": "매일 09:30 · 트렌드 요약 보고", "kv": "09:30",
-          "st": [
-            "ok",
-            "가동"
-          ]
-        },
-        {
-          "nm": "플라우드 동기화", "mt": "12:00 · 23:00 하루 2회 · 누적 197건", "kv": "197건",
-          "st": [
-            "ok",
-            "가동"
-          ]
-        },
-        {
-          "nm": "평일 영업/PM 브리핑", "mt": "평일 08:30 · 영업·PM 일정 브리핑", "kv": "08:30",
-          "st": [
-            "ok",
-            "가동"
-          ]
-        },
-        {
-          "nm": "일일 저녁 성과 보고서", "mt": "매일 21:00 · 채널별 성과 취합", "kv": "21:00",
-          "st": [
-            "ok",
-            "가동"
-          ]
-        }
-      ]
+     "time": "09:30",
+     "ch": "X",
+     "it": "게시물 발행 · EN-21"
+    },
+    {
+     "time": "10:00",
+     "ch": "페이스북",
+     "it": "[23편] 무료 야경 (Seoul Guide)"
+    },
+    {
+     "time": "10:00",
+     "ch": "코딩제로 X · 메인폰",
+     "it": "게시물 발행 (diagram-design)"
+    },
+    {
+     "time": "10:30",
+     "ch": "페이스북 대만 기사 · 메인폰",
+     "it": "번체 기사 발행"
+    },
+    {
+     "time": "10:30",
+     "ch": "포스타입",
+     "it": "채널 수락 확인"
+    },
+    {
+     "time": "11:30",
+     "ch": "해외 소설",
+     "it": "겜판 28화 · 로판 27화"
+    },
+    {
+     "time": "12:00",
+     "ch": "백오피스 · 메인폰",
+     "it": "플라우드 동기화"
+    },
+    {
+     "time": "12:30",
+     "ch": "샤오홍슈 · 메인폰",
+     "it": "매일 발행"
+    },
+    {
+     "time": "13:00",
+     "ch": "쓰레드",
+     "it": "웹소설 홍보 · W3 (로판 파혼)"
+    },
+    {
+     "time": "14:00",
+     "ch": "틱톡 · 피팅2",
+     "it": "숏폼 발행"
+    },
+    {
+     "time": "14:30",
+     "ch": "X",
+     "it": "게시물 발행 · EN-22"
+    },
+    {
+     "time": "15:00",
+     "ch": "쓰레드 · 피팅2",
+     "it": "색 보정 카드 발행"
+    },
+    {
+     "time": "19:00",
+     "ch": "문피아 · 네이버",
+     "it": "연재 발행 (12-01 미발행분 포함)"
+    },
+    {
+     "time": "19:00",
+     "ch": "대만 Meta · 페북 몽골 · 메인폰",
+     "it": "Threads/IG · 몽골어 발행"
+    },
+    {
+     "time": "20:00",
+     "ch": "디시",
+     "it": "로판 홍보 (12-01 미발행분)"
+    },
+    {
+     "time": "20:30",
+     "ch": "X",
+     "it": "게시물 발행 · JP-11"
+    },
+    {
+     "time": "20:30",
+     "ch": "샤오홍슈",
+     "it": "2회차 발행"
+    },
+    {
+     "time": "21:00",
+     "ch": "백오피스 · 메인폰",
+     "it": "일일 저녁 성과 보고서"
+    },
+    {
+     "time": "21:30",
+     "ch": "포스타입",
+     "it": "재확인"
+    },
+    {
+     "time": "22:00",
+     "ch": "통합 비서실",
+     "it": "밤 일괄 업데이트 · 드라이브·시트·노션 반영"
     }
-  ]
+   ],
+   "todos": [
+    {
+     "id": "x-label",
+     "tx": "X 도달 제한 라벨 해제 확인 — 이 폰 @mcted0703(8일 18시간) · 메인폰/직원 폰 계정도 폰 앱에서 상태 확인",
+     "note": "사용자 폰 확인"
+    },
+    {
+     "id": "karma-440",
+     "tx": "《내 눈에 카르마가 보인다》 440화 수령분 → 통합본·드라이브 갱신 (현재 백업 345화)",
+     "note": "440화 기준"
+    },
+    {
+     "id": "credit",
+     "tx": "어제 크레딧 소진으로 밀린 발행 복구 — 문피아·네이버·디시 19:00/20:00, 메인폰 IG·22시 정리",
+     "note": "오늘 재시도"
+    },
+    {
+     "id": "yt-thumb",
+     "tx": "라일라 유튜브 맞춤 썸네일 휴대폰 인증 (현재 자동 프레임 공개 중)",
+     "note": "라일라 폰"
+    },
+    {
+     "id": "mzfit",
+     "tx": "<code>mzfit</code> claude CLI 로그인 갱신 + 티스토리 4계정(C2·C5·F1·F5) 재로그인",
+     "note": "12-01 만료"
+    },
+    {
+     "id": "captcha",
+     "tx": "류이7 몽골 페이스북 8호 이미지 캡차 원격 통과 (2일 연속 보류)",
+     "note": "류이7 폰"
+    },
+    {
+     "id": "piting17",
+     "tx": "피팅1(<code>@piting17</code>) 채널 현황 회신 · 12번째 폰 QR 등록",
+     "note": "2건"
+    },
+    {
+     "id": "infra",
+     "tx": "Upstash <code>openreply-dm</code> 50만 커맨드 한도 · Neon <code>DM</code> 1.07GB 100% 에러 대응",
+     "note": "인프라"
+    }
+   ]
+  },
+  {
+   "id": "monitor",
+   "icon": "📬",
+   "name": "메일·트렌드·자동화",
+   "where": "책상 / 모니터",
+   "short": "자동화 25/25 · 백오피스 4종",
+   "badge": "인프라 한도 2건 · 백오피스 4종",
+   "hot": {
+    "x": 27,
+    "y": 44,
+    "w": 38,
+    "h": 36,
+    "pinX": 45,
+    "pinY": 66
+   },
+   "badgeOrder": 4,
+   "stats": [
+    {
+     "k": "와이프레임",
+     "v": "7<small>/7</small>"
+    },
+    {
+     "k": "시나리오",
+     "v": "5<small>/5</small>",
+     "note": "댓글 50/50"
+    },
+    {
+     "k": "피팅",
+     "v": "53<small>/53</small>"
+    },
+    {
+     "k": "mzfit",
+     "v": "8<small>/8</small>",
+     "note": "티스토리 4 세션 끊김"
+    }
+   ],
+   "notes": [
+    {
+     "lv": "warn",
+     "icon": "🚨",
+     "t": "Upstash·Neon 한도 도달",
+     "x": "openreply-dm 월 50만 커맨드 한도 / DM 스토리지 1.07GB 100% 에러 상태 — DM 자동화 중단 위험"
+    },
+    {
+     "lv": "warn",
+     "icon": "🔑",
+     "t": "mzfit 로그인 만료",
+     "x": "claude CLI 12-01 만료 · 티스토리 4계정(C2·C5·F1·F5) 세션 끊김 — 품앗이 댓글 작업 막힘"
+    },
+    {
+     "lv": "info",
+     "icon": "📈",
+     "t": "어제 자동화 실적",
+     "x": "와이프레임 7/7 · 시나리오 5/5(댓글 50/50) · 피팅 53/53 · mzfit 티스토리 4·네이버 4"
+    },
+    {
+     "lv": "info",
+     "icon": "💻",
+     "t": "메인폰 백오피스 4종 가동",
+     "x": "GitHub 트렌드 09:30 · 플라우드 동기화 12:00/23:00 · 평일 브리핑 08:30 · 저녁 성과 21:00"
+    },
+    {
+     "lv": "info",
+     "icon": "📊",
+     "t": "Drive 트렌드 스크랩",
+     "x": "12-01 10:05 이후 신규 수집 없음(12-01 기록) · 오늘 수집 여부 미확인"
+    }
+   ],
+   "backoffice": [
+    {
+     "nm": "GitHub 트렌드 브리핑",
+     "mt": "매일 09:30 · 트렌드 요약 보고",
+     "kv": "09:30",
+     "st": [
+      "ok",
+      "가동"
+     ]
+    },
+    {
+     "nm": "플라우드 동기화",
+     "mt": "12:00 · 23:00 하루 2회 · 누적 197건",
+     "kv": "197건",
+     "st": [
+      "ok",
+      "가동"
+     ]
+    },
+    {
+     "nm": "평일 영업/PM 브리핑",
+     "mt": "평일 08:30 · 영업·PM 일정 브리핑",
+     "kv": "08:30",
+     "st": [
+      "ok",
+      "가동"
+     ]
+    },
+    {
+     "nm": "일일 저녁 성과 보고서",
+     "mt": "매일 21:00 · 채널별 성과 취합",
+     "kv": "21:00",
+     "st": [
+      "ok",
+      "가동"
+     ]
+    }
+   ]
+  }
+ ]
 }
 </script>
 
@@ -1450,7 +2299,7 @@ nav.tabbar button:active{background:#F6EFE3}
   var novel = rooms.filter(function(r){ return r.id === "novel"; })[0];
   if (novel) {
     var v = $("#view-novel");
-    v.appendChild(viewHead(novel, "책장 · 6작품 · 이 폰 · 메인폰 · 신영 폰"));
+    v.appendChild(viewHead(novel, "책장 · 9작품 · 이 폰 · 메인폰 · 신영 · 직원 폰"));
     (novel.groups || []).forEach(function(g){
       if (g.divider) { v.appendChild(el("div", "gdiv", esc(g.divider))); return; }
       var c = el("div", "card");
@@ -1472,7 +2321,7 @@ nav.tabbar button:active{background:#F6EFE3}
   var ch = rooms.filter(function(r){ return r.id === "channels"; })[0];
   if (ch) {
     var v2 = $("#view-channels");
-    v2.appendChild(viewHead(ch, "스튜디오 · 이 폰 4 · 메인폰 8 · 신영 폰 5 = 17개 채널"));
+    v2.appendChild(viewHead(ch, "스튜디오 · 플랫폼 10종 · 계정 45 · 담당 폰 12대 커버리지"));
     var c2 = el("div", "card");
     (ch.groups || []).forEach(function(g){
       if (g.divider) { c2.innerHTML += '<div class="gdiv">' + esc(g.divider) + '</div>'; return; }
@@ -1617,7 +2466,7 @@ nav.tabbar button:active{background:#F6EFE3}
 
     var bCard = el("div", "card flat");
     bCard.innerHTML = '<div class="row" style="background:#FFFDF9"><div style="flex:1">' +
-      '<div class="nm">📊 Drive 트렌드 스크랩 DB</div><div class="mt">누적 수집 행</div></div>' +
+      '<div class="nm">📊 Drive 트렌드 스크랩 DB</div><div class="mt">누적 수집 행 (12-01 기준)</div></div>' +
       '<div class="rt"><div class="kv num" style="font-size:15px">1,708행</div></div></div>';
     v4.appendChild(bCard);
   }
