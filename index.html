@@ -2251,7 +2251,8 @@ nav.tabbar button:active{background:#F6EFE3}
 
   if (META.date) {
     $("#foot").innerHTML = esc(META.title || "아쿠아 비서실") + " · " + esc(META.date) +
-      " 기준<br>데이터: " + esc(META.updatedAt || "") + " 업데이트 · " + esc(META.timezone || "Asia/Seoul");
+      " 기준<br>데이터: " + esc(META.updatedAt || "") + " 업데이트 · " + esc(META.timezone || "Asia/Seoul") +
+      '<br><span style="font-size:9px;color:#C4B4A2">출처: &#xF8FF; <a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Weather</a> · 대기질 <a href="https://www.airkorea.or.kr/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">AirKorea</a></span>';
   }
 
   /* ── 뷰 전환 ─────────────────────────────────── */
