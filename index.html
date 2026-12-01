@@ -356,7 +356,7 @@ nav.tabbar button:active{background:#F6EFE3}
       <div class="logo" id="logo">ㅇ</div>
       <div>
         <div class="hd-title" id="hd-title">아쿠아 비서실</div>
-        <div class="hd-sub" id="hd-sub">피클 통합 HQ · 12-Phone HQ (총괄 2 + 직원 10)</div>
+        <div class="hd-sub" id="hd-sub">12-Phone HQ (총괄 2 + 직원 10)</div>
       </div>
       <div class="hd-date" id="hd-date"><b>—</b>—</div>
     </div>
@@ -409,7 +409,7 @@ nav.tabbar button:active{background:#F6EFE3}
 <script id="office-data" type="application/json">
 {
   "meta": {
-    "title": "아쿠아 비서실", "subtitle": "피클 통합 HQ · 12-Phone HQ (총괄 2 + 직원 10)", "date": "2026-12-01 (화)",
+    "title": "아쿠아 비서실", "subtitle": "12-Phone HQ (총괄 2 + 직원 10)", "date": "2026-12-01 (화)",
     "fullDate": "2026-12-01", "updatedAt": "10:00", "timezone": "Asia/Seoul"
   },
   "weather": {
@@ -1289,7 +1289,7 @@ nav.tabbar button:active{background:#F6EFE3}
     var vT = $("#view-team");
     var headT = el("div", "viewhead");
     headT.innerHTML = '<div class="bi">👥</div><div><h1>12-Phone HQ 피클 팀</h1>' +
-      '<p>총괄 2 + 직원 ' + staff.length + ' · 직원 ' + staffLinked + '/' + staff.length + ' 연결 · 슬롯 대기 ' + counts.pending + '</p></div>' +
+      '<p>총괄 2 + 직원 ' + staff.length + ' · 연결 ' + staffLinked + '/' + staff.length + ' · 슬롯 대기 ' + counts.pending + '</p></div>' +
       '<button class="back" type="button">홈 ›</button>';
     headT.querySelector(".back").addEventListener("click", function(){ go("home"); });
     vT.appendChild(headT);
