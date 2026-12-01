@@ -1002,7 +1002,7 @@ nav.tabbar button:active{background:#F6EFE3}
    "icon": "📱",
    "name": "SNS·해외 채널",
    "where": "스튜디오",
-   "short": "플랫폼 10종 · 계정 45 · 12대 커버리지",
+   "short": "플랫폼 10종 · 계정 52 · 12대 커버리지",
    "badge": "플랫폼별 정리 · X 3계정 제한",
    "hot": {
     "x": 69,
@@ -1577,7 +1577,7 @@ nav.tabbar button:active{background:#F6EFE3}
     },
     {
      "title": "커버리지",
-     "tag": "가동 8 · 대기 3 · 미등록 1",
+     "tag": "가동 8 · 대기 4",
      "rows": [
       {
        "nm": "아쿠아 · 이 폰 (@choihyeogjae5)",
@@ -1694,8 +1694,8 @@ nav.tabbar button:active{background:#F6EFE3}
      "tag": "Drive 내부",
      "rows": [
       {
-       "nm": "📦 핵심자료 및 콘텐츠소스",
-       "mt": "공용 드라이브 폴더 · <a href=\"https://drive.google.com/drive/folders/16ggfgyANt96O3U_1Pe-UqZkoGVZDRF3D\" target=\"_blank\" rel=\"noopener\" style=\"color:#7E63C4;text-decoration:underline\">16ggfgyA…F3D 폴더 열기</a>",
+       "nm": "📦 핵심자료 및 콘텐츠소스 — <a href=\"https://drive.google.com/drive/folders/16ggfgyANt96O3U_1Pe-UqZkoGVZDRF3D\" target=\"_blank\" rel=\"noopener\" style=\"color:#7E63C4;text-decoration:underline\">폴더 열기</a>",
+       "mt": "공용 드라이브 폴더 16ggfgyA…F3D · 콘텐츠 소스 모음",
        "kv": "폴더",
        "st": [
         "info",
@@ -1703,8 +1703,8 @@ nav.tabbar button:active{background:#F6EFE3}
        ]
       },
       {
-       "nm": "📊 통합비서실 드라이브 업로드 인덱스",
-       "mt": "<a href=\"https://docs.google.com/spreadsheets/d/1zGENevQJQ1PHIPu-GMW2Gf5Ao9YAM2utMGtOAawtHFQ/edit\" target=\"_blank\" rel=\"noopener\" style=\"color:#7E63C4;text-decoration:underline\">업로드 인덱스 시트 열기</a> · 업로드 현황·경로 기록",
+       "nm": "📊 드라이브 업로드 인덱스 — <a href=\"https://docs.google.com/spreadsheets/d/1zGENevQJQ1PHIPu-GMW2Gf5Ao9YAM2utMGtOAawtHFQ/edit\" target=\"_blank\" rel=\"noopener\" style=\"color:#7E63C4;text-decoration:underline\">시트 열기</a>",
+       "mt": "업로드 현황·경로 기록 시트",
        "kv": "시트",
        "st": [
         "info",
@@ -1712,8 +1712,8 @@ nav.tabbar button:active{background:#F6EFE3}
        ]
       },
       {
-       "nm": "공유 플레이북 3종",
-       "mt": "<a href=\"https://docs.google.com/document/d/1SbOgRacR1DPtC2TwiOi8qeqzrFWXk1iU\" target=\"_blank\" rel=\"noopener\" style=\"color:#7E63C4;text-decoration:underline\">플레이북 문서 열기</a> · 쓰레드 규칙·바이럴 분석 2종",
+       "nm": "공유 플레이북 3종 — <a href=\"https://docs.google.com/document/d/1SbOgRacR1DPtC2TwiOi8qeqzrFWXk1iU\" target=\"_blank\" rel=\"noopener\" style=\"color:#7E63C4;text-decoration:underline\">문서 열기</a>",
+       "mt": "쓰레드 카피 규칙 · 바이럴 분석 2종",
        "kv": "3종",
        "st": [
         "info",
@@ -2321,7 +2321,7 @@ nav.tabbar button:active{background:#F6EFE3}
   var ch = rooms.filter(function(r){ return r.id === "channels"; })[0];
   if (ch) {
     var v2 = $("#view-channels");
-    v2.appendChild(viewHead(ch, "스튜디오 · 플랫폼 10종 · 계정 45 · 담당 폰 12대 커버리지"));
+    v2.appendChild(viewHead(ch, "스튜디오 · 플랫폼 10종 · 계정 52 · 담당 폰 12대 커버리지"));
     var c2 = el("div", "card");
     (ch.groups || []).forEach(function(g){
       if (g.divider) { c2.innerHTML += '<div class="gdiv">' + esc(g.divider) + '</div>'; return; }
