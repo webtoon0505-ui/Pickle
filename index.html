@@ -1230,7 +1230,7 @@ nav.tabbar button:active{background:#F6EFE3}
   team.forEach(function(m){ counts[m.status] = (counts[m.status] || 0) + 1; });
   var execs = team.filter(function(m){ return m.group === "exec"; });
   var staff = team.filter(function(m){ return m.group !== "exec"; });
-  var staffLinked = staff.filter(function(m){ return m.status === "active" || m.status === "linked"; }).length;
+  var staffLinked = staff.filter(function(m){ return m.status !== "pending"; }).length;
   var slotOpen = staff.filter(function(m){ return m.status === "pending"; }).length;
   var hqSummary = "총괄 " + execs.length + " (비서총괄·기획총괄) · 직원 " + staffLinked + "/" + staff.length +
     " 연결 (" + slotOpen + "슬롯 대기)";
@@ -1289,12 +1289,12 @@ nav.tabbar button:active{background:#F6EFE3}
     var vT = $("#view-team");
     var headT = el("div", "viewhead");
     headT.innerHTML = '<div class="bi">👥</div><div><h1>12-Phone HQ 피클 팀</h1>' +
-      '<p>총괄 2 + 직원 최대 10 · 가동 ' + counts.active + ' · 연결 ' + counts.linked + ' · 슬롯 대기 ' + counts.pending + '</p></div>' +
+      '<p>총괄 2 + 직원 ' + staff.length + ' · 직원 ' + staffLinked + '/' + staff.length + ' 연결 · 슬롯 대기 ' + counts.pending + '</p></div>' +
       '<button class="back" type="button">홈 ›</button>';
     headT.querySelector(".back").addEventListener("click", function(){ go("home"); });
     vT.appendChild(headT);
 
-    var linkN = counts.active + counts.linked;
+    var linkN = execs.length + staffLinked;
     var pct = Math.round(linkN / team.length * 100);
     var sumCard = el("div", "card");
     sumCard.innerHTML = '<div class="sect"><h2>🛰 연결 상태</h2><span class="cnt">' + linkN + '/' + team.length + ' 연결</span></div>' +
