@@ -287,7 +287,8 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;ba
 }
 .av .sd{position:absolute;right:-2px;bottom:-2px;width:10px;height:10px;border-radius:50%;border:2px solid #fff}
 .av.big{width:40px;height:40px;border-radius:14px;font-size:14px}
-.trow{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:9px}
+.trow{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px;scrollbar-width:none;-ms-overflow-style:none}
+.trow::-webkit-scrollbar{display:none;height:0}
 .tchip{
   flex:none;display:flex;flex-direction:column;align-items:center;gap:3px;min-width:52px;max-width:72px;
   background:none;border:0;font:inherit;color:inherit;padding:2px 0;cursor:pointer;
