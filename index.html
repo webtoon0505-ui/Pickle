@@ -477,7 +477,7 @@ nav.tabbar button:active{background:#F6EFE3}
     },
     {
       "time": "오늘 09:15", "from": "아쿠아", "to": "전체 6대", "kind": "상태 취합", "ok": true,
-      "text": "가동 3 · 연결 1 · 대기 2 — 통합 비서실 화면 갱신"
+      "text": "가동 4 · 대기 2 — 메인폰 8채널·3작품 · 신영 5채널·문명전쟁 통합 반영"
     }
   ],
   "rooms": [
@@ -721,7 +721,7 @@ nav.tabbar button:active{background:#F6EFE3}
           ]
         },
         {
-          "divider": "메인폰 · 최○○ (@choihyeogjae6) — 8개 SNS 채널 (웹소설 3작품은 연재실)"
+          "divider": "메인폰 · 최○○ (@choihyeogjae6) — 8개 SNS 채널"
         },
         {
           "title": "샤오홍슈", "tag": "메인폰 1순위 · 49375869930",
@@ -1016,7 +1016,7 @@ nav.tabbar button:active{background:#F6EFE3}
           "lv": "info", "icon": "📈", "t": "어제 자동화 실적", "x": "와이프레임 7/7 · 시나리오 5/5(댓글 50/50) · 피팅 50/50 · mzfit 8/8"
         },
         {
-          "lv": "info", "icon": "🖥", "t": "메인폰 백오피스 4종 가동",
+          "lv": "info", "icon": "💻", "t": "메인폰 백오피스 4종 가동",
           "x": "GitHub 트렌드 09:30 · 플라우드 동기화 12:00/23:00(197건) · 평일 브리핑 08:30 · 저녁 성과 21:00"
         },
         {
@@ -1474,7 +1474,7 @@ nav.tabbar button:active{background:#F6EFE3}
 
     if (mon.backoffice && mon.backoffice.length) {
       var boCard = el("div", "card");
-      boCard.innerHTML = '<div class="sect"><h2>🖥 메인폰 백오피스 · @choihyeogjae6</h2><span class="cnt">' +
+      boCard.innerHTML = '<div class="sect"><h2>💻 메인폰 백오피스 · @choihyeogjae6</h2><span class="cnt">' +
         mon.backoffice.length + '종 자동</span></div>' +
         mon.backoffice.map(function(b){
           var bst = b.st ? '<span class="st ' + b.st[0] + '">' + esc(b.st[1]) + '</span>' : "";
