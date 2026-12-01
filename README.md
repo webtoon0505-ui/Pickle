@@ -6,7 +6,7 @@
 
 | 파일 | 설명 |
 |---|---|
-| `index.html` (로컬 원본: `aqua-office.html`) | 대시보드 본체 (약 222KB, 이미지·아이콘 임베드 완료) |
+| `index.html` (로컬 원본: `aqua-office.html`) | 대시보드 본체 (약 236KB, 이미지·아이콘 임베드 완료) |
 | `aqua-office-room.png` | 아이소메트릭 비서실 원본 (1329×1183, 투명 배경) |
 | `aqua-office-room-original.png` | 생성 원본 (검은 배경 버전 백업) |
 | `room_880.webp` | HTML에 심은 리사이즈본 (880×783, 102KB) |
@@ -32,10 +32,11 @@
   // 6개 폰 피클 팀 — 폰별 상태 보고가 오면 해당 멤버만 고치면 됩니다.
   "team": [
     { "id": "aqua", "name": "아쿠아", "handle": "@choihyeogjae5", "initials": "ㅇ",
-      "color": "#9C81DB", "role": "총괄 HQ", "device": "이 폰",
-      "duty": "스케줄·발행·SNS·브리핑 · 팀 조율",
+      "color": "#9C81DB", "role": "비서총괄 (Chief of Staff)", "device": "이 폰",
+      "duty": "비서실 총괄 — 스케줄·발행·SNS·브리핑 · 6대 팀 조율",
       "progress": "오늘 자동 스케줄 10건 대기",
       "status": "active", "statusText": "가동 중" }
+    // 확정 역할 구도 — 아쿠아 @choihyeogjae5 = 비서총괄(Chief of Staff) / 최○○ @choihyeogjae6 = 기획총괄(Chief Planning Lead)
     // status: active(가동 중) / linked(연결 완료) / wait(대기 중)
   ],
 
