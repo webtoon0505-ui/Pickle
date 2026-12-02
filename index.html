@@ -2277,7 +2277,7 @@ nav.tabbar button:active{background:#F6EFE3}
   var novel = rooms.filter(function(r){ return r.id === "novel"; })[0];
   if (novel) {
     var v = $("#view-novel");
-    v.appendChild(viewHead(novel, "책장 · 9작품 · 이 폰 · 메인폰 · 보들이 · 직원 폰"));
+    v.appendChild(viewHead(novel, "책장 · 11작품 · 이 폰 · 메인폰 · 보들이 · 직원 폰"));
     (novel.groups || []).forEach(function(g){
       if (g.divider) { v.appendChild(el("div", "gdiv", esc(g.divider))); return; }
       var c = el("div", "card");
