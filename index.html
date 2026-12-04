@@ -2140,7 +2140,12 @@ nav.tabbar button:active{background:#F6EFE3}
       "가동"
      ]
     }
-   ]
+   ],
+   "summary": {
+    "nm": "합계 4종 실행 · 네이버 5라인 차단",
+    "mt": "와이프레임 7/7 · 피팅 게시 5/5(댓글 49/51) · mzfit 8/8 · 샤오홍슈 소재 103건 USED / 네이버·한신·광개토·문명전쟁·칭기즈칸은 로그인 차단으로 0편",
+    "st": "완료"
+   }
   }
  ]
 }</script>
@@ -2567,14 +2572,15 @@ nav.tabbar button:active{background:#F6EFE3}
     v4.appendChild(viewHead(mon, "책상 · 자동화 실적 · 업무폰 백오피스 · 트렌드 DB · 보안 알림"));
 
     var sCard = el("div", "card");
-    sCard.innerHTML = '<div class="sect"><h2>🤖 어제 자동화 실적</h2><span class="cnt">4종</span></div>' +
+    sCard.innerHTML = '<div class="sect"><h2>🤖 오늘 자동화 실적</h2><span class="cnt">' + (mon.stats || []).length + '종</span></div>' +
       '<div class="stats">' + (mon.stats || []).map(function(s){
         return '<div class="stat"><div class="k">' + esc(s.k) + '</div><div class="v">' + s.v +
           '</div>' + (s.note ? '<div class="k" style="margin-top:3px;font-weight:600">' + esc(s.note) + '</div>' : '') + '</div>';
       }).join("") + '</div>' +
       '<div class="row" style="background:#F8FBF8;border-color:#DFEDE4"><div style="flex:1">' +
-      '<div class="nm">합계 25/25 실행</div><div class="mt">어제 예정된 자동 작업 전량 실행 · 피팅 댓글 51/53(96.2%)</div></div>' +
-      '<div class="rt"><span class="st ok">100%</span></div></div>';
+      '<div class="nm">' + (mon.summary && mon.summary.nm ? esc(mon.summary.nm) : '오늘 자동 작업 실행') + '</div>' +
+      '<div class="mt">' + (mon.summary && mon.summary.mt ? esc(mon.summary.mt) : '') + '</div></div>' +
+      '<div class="rt"><span class="st ok">' + (mon.summary && mon.summary.st ? esc(mon.summary.st) : '완료') + '</span></div></div>';
     v4.appendChild(sCard);
 
     if (mon.backoffice && mon.backoffice.length) {
